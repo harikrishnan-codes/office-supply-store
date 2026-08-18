@@ -114,10 +114,29 @@
   pointer-events: none;
 }
 
-.hud-corner.top-left { top: -2px; left: -2px; border-width: 2px 0 0 2px; }
-.hud-corner.top-right { top: -2px; right: -2px; border-width: 2px 2px 0 0; }
-.hud-corner.bottom-left { bottom: -2px; left: -2px; border-width: 0 0 2px 2px; }
-.hud-corner.bottom-right { bottom: -2px; right: -2px; border-width: 0 2px 2px 0; }
+.hud-corner.top-left {
+  top: -2px;
+  left: -2px;
+  border-width: 2px 0 0 2px;
+}
+
+.hud-corner.top-right {
+  top: -2px;
+  right: -2px;
+  border-width: 2px 2px 0 0;
+}
+
+.hud-corner.bottom-left {
+  bottom: -2px;
+  left: -2px;
+  border-width: 0 0 2px 2px;
+}
+
+.hud-corner.bottom-right {
+  bottom: -2px;
+  right: -2px;
+  border-width: 0 2px 2px 0;
+}
 
 .ergo-image-container {
   position: relative;
@@ -146,8 +165,13 @@
 }
 
 @keyframes hudSweep {
-  0% { background-position: 0% 0%; }
-  100% { background-position: 0% 200%; }
+  0% {
+    background-position: 0% 0%;
+  }
+
+  100% {
+    background-position: 0% 200%;
+  }
 }
 
 /* Biomech HUD Interactive Target Points */
@@ -179,8 +203,17 @@
 }
 
 @keyframes targetPulse {
-  0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.6); opacity: 0.4; }
+
+  0%,
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.6);
+    opacity: 0.4;
+  }
 }
 
 .target-label {
@@ -352,24 +385,39 @@
 }
 
 @keyframes auroraDrift1 {
-  0% { transform: translate(0, 0) scale(1); }
-  100% { transform: translate(120px, 80px) scale(1.15); }
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  100% {
+    transform: translate(120px, 80px) scale(1.15);
+  }
 }
 
 @keyframes auroraDrift2 {
-  0% { transform: translate(0, 0) scale(1); }
-  100% { transform: translate(-100px, -90px) scale(1.2); }
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  100% {
+    transform: translate(-100px, -90px) scale(1.2);
+  }
 }
 
 @keyframes auroraDrift3 {
-  0% { transform: translate(0, 0) scale(0.9); }
-  100% { transform: translate(80px, -60px) scale(1.1); }
+  0% {
+    transform: translate(0, 0) scale(0.9);
+  }
+
+  100% {
+    transform: translate(80px, -60px) scale(1.1);
+  }
 }
 
 .aurora-noise-overlay {
   position: absolute;
   inset: 0;
-  background-image: 
+  background-image:
     linear-gradient(var(--border-subtle) 1px, transparent 1px),
     linear-gradient(90deg, var(--border-subtle) 1px, transparent 1px);
   background-size: 32px 32px;
@@ -435,12 +483,10 @@
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    135deg,
-    rgba(120, 194, 69, 0.12) 0%,
-    rgba(242, 186, 22, 0.08) 50%,
-    rgba(168, 36, 214, 0.12) 100%
-  );
+  background: linear-gradient(135deg,
+      rgba(120, 194, 69, 0.12) 0%,
+      rgba(242, 186, 22, 0.08) 50%,
+      rgba(168, 36, 214, 0.12) 100%);
   opacity: 0.5;
   pointer-events: none;
   transition: opacity 0.4s ease;
@@ -802,10 +848,29 @@
   pointer-events: none;
 }
 
-.screen-reticle-tl { top: 12px; left: 12px; border-width: 2px 0 0 2px; }
-.screen-reticle-tr { top: 12px; right: 12px; border-width: 2px 2px 0 0; }
-.screen-reticle-bl { bottom: 12px; left: 12px; border-width: 0 0 2px 2px; }
-.screen-reticle-br { bottom: 12px; right: 12px; border-width: 0 2px 2px 0; }
+.screen-reticle-tl {
+  top: 12px;
+  left: 12px;
+  border-width: 2px 0 0 2px;
+}
+
+.screen-reticle-tr {
+  top: 12px;
+  right: 12px;
+  border-width: 2px 2px 0 0;
+}
+
+.screen-reticle-bl {
+  bottom: 12px;
+  left: 12px;
+  border-width: 0 0 2px 2px;
+}
+
+.screen-reticle-br {
+  bottom: 12px;
+  right: 12px;
+  border-width: 0 2px 2px 0;
+}
 
 .screen-header-bar {
   display: flex;
@@ -1237,7 +1302,7 @@
     font-size: var(--fs-p-sm);
   }
 
-  /* Switch flex from horizontal to vertical accordion on mobile/tablet */
+  /* Switch flex from horizontal to vertical accordion on tablet/mobile */
   .accordion-strip {
     flex-direction: column;
     height: 720px;
@@ -1290,7 +1355,6 @@
 
 
 
-
 .ergon-final-section {
   position: relative;
   background-color: var(--bg-main);
@@ -1317,7 +1381,7 @@
 .ergon-final-grid-bg {
   position: absolute;
   inset: 0;
-  background-image: 
+  background-image:
     linear-gradient(var(--border-subtle) 1px, transparent 1px),
     linear-gradient(90deg, var(--border-subtle) 1px, transparent 1px);
   background-size: 32px 32px;

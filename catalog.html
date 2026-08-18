@@ -108,11 +108,16 @@
 
         <div class="catalog-filter-bar" data-intro-anim="filter">
           <div class="filter-pills">
-            <button class="filter-btn active" data-filter="all" onclick="window.location.href='error.html'">All Modules</button>
-            <button class="filter-btn" data-filter="desks" onclick="window.location.href='error.html'">Monolith Desks</button>
-            <button class="filter-btn" data-filter="tactile" onclick="window.location.href='error.html'">Tactile Cores</button>
-            <button class="filter-btn" data-filter="optical" onclick="window.location.href='error.html'">Optical HUD</button>
-            <button class="filter-btn" data-filter="acoustic" onclick="window.location.href='error.html'">Acoustic Panels</button>
+            <button class="filter-btn active" data-filter="all" onclick="window.location.href='error.html'">All
+              Modules</button>
+            <button class="filter-btn" data-filter="desks" onclick="window.location.href='error.html'">Monolith
+              Desks</button>
+            <button class="filter-btn" data-filter="tactile" onclick="window.location.href='error.html'">Tactile
+              Cores</button>
+            <button class="filter-btn" data-filter="optical" onclick="window.location.href='error.html'">Optical
+              HUD</button>
+            <button class="filter-btn" data-filter="acoustic" onclick="window.location.href='error.html'">Acoustic
+              Panels</button>
           </div>
         </div>
       </div>
@@ -125,458 +130,472 @@
 
 
   <section class="pipeline-section" id="production-pipeline">
-  <div class="pipeline-container">
-    <div class="pipeline-layout">
+    <div class="pipeline-container">
+      <div class="pipeline-layout">
 
-      <!-- Left Sticky Sidebar -->
-      <div class="pipeline-sticky-col">
-        <div class="sticky-inner">
-          <div class="hud-badge">
-            <i class="fa-solid fa-microchip"></i>
-            <span>PHASE DEPLOYMENT MATRIX</span>
+        <!-- Left Sticky Sidebar -->
+        <div class="pipeline-sticky-col">
+          <div class="sticky-inner">
+            <div class="hud-badge">
+              <i class="fa-solid fa-microchip"></i>
+              <span>PHASE DEPLOYMENT MATRIX</span>
+            </div>
+            <h2 class="sticky-title">
+              Precision Milling <br>
+              <span class="text-highlight">&amp; Assembly Pipeline</span>
+            </h2>
+            <p class="sticky-desc">
+              Every workspace chassis advances through strict four-stage micro-machining and resonance tuning cycles
+              before final deployment.
+            </p>
+            <div class="sticky-action">
+              <a href="error.html" class="btn btn-primary">
+                <span>View Tolerance Cert</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
           </div>
-          <h2 class="sticky-title">
-            Precision Milling <br>
-            <span class="text-highlight">&amp; Assembly Pipeline</span>
-          </h2>
-          <p class="sticky-desc">
-            Every workspace chassis advances through strict four-stage micro-machining and resonance tuning cycles before final deployment.
-          </p>
-          <div class="sticky-action">
-            <a href="error.html" class="btn btn-primary">
-              <span>View Tolerance Cert</span>
+        </div>
+
+        <!-- Right Scrolling Content -->
+        <div class="pipeline-scroll-col">
+
+          <!-- Step 1 -->
+          <div class="pipeline-card" data-pipeline-step>
+            <div class="step-num-pill">PHASE // 01</div>
+            <div class="step-icon-wrap">
+              <i class="fa-solid fa-cube"></i>
+            </div>
+            <h3 class="step-heading">Billet Extrusion &amp; 5-Axis CNC</h3>
+            <p class="step-text">
+              Solid billet 6061-T6 aluminium ingots undergo multi-axis precision CNC passes to achieve continuous
+              structural rigidity with ±0.01mm internal tolerances.
+            </p>
+            <div class="step-meta-row">
+              <span><i class="fa-solid fa-microscope"></i> Laser Coordinate Inspection</span>
+              <span><i class="fa-solid fa-tag"></i> 6061-T6 Raw Ingot</span>
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="pipeline-card" data-pipeline-step>
+            <div class="step-num-pill">PHASE // 02</div>
+            <div class="step-icon-wrap">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3 class="step-heading">Micro-Bead Blasting &amp; Hard Anodization</h3>
+            <p class="step-text">
+              Surfaces receive a uniform micro-glass bead blast followed by Type III hard anodization, creating an
+              ultra-durable, glare-resistant matte surface shield.
+            </p>
+            <div class="step-meta-row">
+              <span><i class="fa-solid fa-layer-group"></i> 25µm Oxide Layer</span>
+              <span><i class="fa-solid fa-shield-halved"></i> Anti-Scratch Matrix</span>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="pipeline-card" data-pipeline-step>
+            <div class="step-num-pill">PHASE // 03</div>
+            <div class="step-icon-wrap">
+              <i class="fa-solid fa-sliders"></i>
+            </div>
+            <h3 class="step-heading">Acoustic Isolation &amp; Gasket Integration</h3>
+            <p class="step-text">
+              High-density Poron gaskets and custom brass weight dampeners are seated to completely isolate vibration
+              transfer across keyboard plates and cantilever arms.
+            </p>
+            <div class="step-meta-row">
+              <span><i class="fa-solid fa-wave-square"></i> Resonance Decoupled</span>
+              <span><i class="fa-solid fa-check-double"></i> 0.95 NRC Damping</span>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="pipeline-card" data-pipeline-step>
+            <div class="step-num-pill">PHASE // 04</div>
+            <div class="step-icon-wrap">
+              <i class="fa-solid fa-gauge-high"></i>
+            </div>
+            <h3 class="step-heading">Dual-Actuator Telemetry &amp; Stress Pass</h3>
+            <p class="step-text">
+              Dual motorized lift columns undergo 10,000-cycle elevation stress cycles under 240 KG payload thresholds
+              to calibrate silent motor harmonics below 35dB.
+            </p>
+            <div class="step-meta-row">
+              <span><i class="fa-solid fa-bolt"></i> 10K Continuous Cycles</span>
+              <span><i class="fa-solid fa-circle-check"></i> Quality Matrix Signed</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <section class="clipped-matrix-section" id="hardware-matrix">
+    <div class="clipped-container">
+      <div class="clipped-header">
+        <div class="hud-badge" data-clip-reveal="badge">
+          <i class="fa-solid fa-draw-polygon"></i>
+          <span>POLYGONAL TELEMETRY // CORE MODULES</span>
+        </div>
+        <h2 class="clipped-title" data-clip-reveal="title">
+          Segmented Structural <span class="text-highlight">Architecture</span>
+        </h2>
+        <p class="clipped-desc" data-clip-reveal="desc">
+          Hover over the polygon nodes to morph dynamic geometry and reveal isolated mechanical subsystem metrics.
+        </p>
+      </div>
+
+      <div class="clipped-grid">
+        <!-- Poly Card 1 -->
+        <div class="poly-card-container" data-clip-card>
+          <div class="poly-card-outer">
+            <div class="poly-card-inner">
+              <div class="poly-bg-grid"></div>
+              <div class="poly-content">
+                <div class="poly-header">
+                  <span class="poly-hud-tag">NODE // 01</span>
+                  <span class="poly-status"><i class="fa-solid fa-circle"></i> ACTIVE</span>
+                </div>
+                <div class="poly-icon-box">
+                  <i class="fa-solid fa-microchip"></i>
+                </div>
+                <h3 class="poly-heading">CNC Monolith Billet</h3>
+                <p class="poly-text">
+                  Multi-axis chamfered joints with internal wire runs. Aerospace aluminium engineered to disperse
+                  mechanical stress across lateral load points.
+                </p>
+                <div class="poly-metrics">
+                  <div class="poly-metric-item">
+                    <span class="p-val">6061-T6</span>
+                    <span class="p-lbl">ALLOY CODE</span>
+                  </div>
+                  <div class="poly-metric-item">
+                    <span class="p-val">0.02MM</span>
+                    <span class="p-lbl">TOLERANCE</span>
+                  </div>
+                </div>
+                <a href="error.html" class="btn btn-primary poly-btn">
+                  <span>View CAD Mesh</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Poly Card 2 -->
+        <div class="poly-card-container" data-clip-card>
+          <div class="poly-card-outer">
+            <div class="poly-card-inner">
+              <div class="poly-bg-grid"></div>
+              <div class="poly-content">
+                <div class="poly-header">
+                  <span class="poly-hud-tag">NODE // 02</span>
+                  <span class="poly-status"><i class="fa-solid fa-circle"></i> ACTIVE</span>
+                </div>
+                <div class="poly-icon-box">
+                  <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h3 class="poly-heading">Resonance Core Gaskets</h3>
+                <p class="poly-text">
+                  Isolated Poron leaf-spring perimeter dampening eliminates vibrational resonance transfer between
+                  mechanical switches and worktops.
+                </p>
+                <div class="poly-metrics">
+                  <div class="poly-metric-item">
+                    <span class="p-val">NRC 0.95</span>
+                    <span class="p-lbl">DAMPENING</span>
+                  </div>
+                  <div class="poly-metric-item">
+                    <span class="p-val">62G</span>
+                    <span class="p-lbl">ISOLATION</span>
+                  </div>
+                </div>
+                <a href="error.html" class="btn btn-primary poly-btn">
+                  <span>View Acoustic Log</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Poly Card 3 -->
+        <div class="poly-card-container" data-clip-card>
+          <div class="poly-card-outer">
+            <div class="poly-card-inner">
+              <div class="poly-bg-grid"></div>
+              <div class="poly-content">
+                <div class="poly-header">
+                  <span class="poly-hud-tag">NODE // 03</span>
+                  <span class="poly-status"><i class="fa-solid fa-circle"></i> ACTIVE</span>
+                </div>
+                <div class="poly-icon-box">
+                  <i class="fa-solid fa-wave-square"></i>
+                </div>
+                <h3 class="poly-heading">Optical HUD Matrix</h3>
+                <p class="poly-text">
+                  45° asymmetrical linear optical chamber casts focused, glare-free illuminance across high-density
+                  monitor setups and desk peripherals.
+                </p>
+                <div class="poly-metrics">
+                  <div class="poly-metric-item">
+                    <span class="p-val">CRI 98+</span>
+                    <span class="p-lbl">SPECTRUM</span>
+                  </div>
+                  <div class="poly-metric-item">
+                    <span class="p-val">0%</span>
+                    <span class="p-lbl">GLARE REFLECT</span>
+                  </div>
+                </div>
+                <a href="error.html" class="btn btn-primary poly-btn">
+                  <span>View Lux Matrix</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <section class="stream-section" id="stream-diagnostics">
+    <div class="stream-container">
+      <div class="stream-header">
+        <div class="hud-badge" data-stream-reveal="badge">
+          <i class="fa-solid fa-layer-group"></i>
+          <span>LINEAR FEED // HARDWARE TELEMETRY</span>
+        </div>
+        <h2 class="stream-title" data-stream-reveal="title">
+          Operational <span class="text-highlight">Subsystem Registry</span>
+        </h2>
+        <p class="stream-desc" data-stream-reveal="desc">
+          Continuous diagnostic feed of deployable workspace modules. Clean horizontal layout with live specs and
+          routing.
+        </p>
+      </div>
+
+      <div class="stream-list">
+        <!-- Item 01 -->
+        <div class="stream-row" data-stream-item>
+          <div class="stream-col-id">
+            <span class="stream-index">01</span>
+            <span class="stream-tag">MK-IX BILLET</span>
+          </div>
+
+          <div class="stream-col-info">
+            <h3 class="stream-name">Cantilever Monolith Desks</h3>
+            <p class="stream-subtext">Solid 6061-T6 aerospace aluminium frame, dual-stage actuators, zero vibrational
+              resonance.</p>
+          </div>
+
+          <div class="stream-col-specs">
+            <div class="stream-spec-unit">
+              <span class="spec-label">PAYLOAD</span>
+              <span class="spec-value">240 KG</span>
+            </div>
+            <div class="stream-spec-unit">
+              <span class="spec-label">ACOUSTICS</span>
+              <span class="spec-value">&lt;35 dB</span>
+            </div>
+            <div class="stream-spec-unit">
+              <span class="spec-label">TOLERANCE</span>
+              <span class="spec-value">±0.01mm</span>
+            </div>
+          </div>
+
+          <div class="stream-col-action">
+            <a href="error.html" class="btn btn-primary stream-btn">
+              <span>Procure</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Item 02 -->
+        <div class="stream-row" data-stream-item>
+          <div class="stream-col-id">
+            <span class="stream-index">02</span>
+            <span class="stream-tag yellow">TACTILE-65</span>
+          </div>
+
+          <div class="stream-col-info">
+            <h3 class="stream-name">Tactile Core Gasket Unit</h3>
+            <p class="stream-subtext">FR4 mounting plate, Poron acoustic dampening foam, factory-lubed linear switches.
+            </p>
+          </div>
+
+          <div class="stream-col-specs">
+            <div class="stream-spec-unit">
+              <span class="spec-label">POLLING</span>
+              <span class="spec-value">1000 Hz</span>
+            </div>
+            <div class="spec-unit">
+              <span class="spec-label">LATENCY</span>
+              <span class="spec-value">0.1 ms</span>
+            </div>
+            <div class="stream-spec-unit">
+              <span class="spec-label">FORCE</span>
+              <span class="spec-value">62g</span>
+            </div>
+          </div>
+
+          <div class="stream-col-action">
+            <a href="error.html" class="btn btn-primary stream-btn">
+              <span>Procure</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Item 03 -->
+        <div class="stream-row" data-stream-item>
+          <div class="stream-col-id">
+            <span class="stream-index">03</span>
+            <span class="stream-tag purple">OPTIC-HUD</span>
+          </div>
+
+          <div class="stream-col-info">
+            <h3 class="stream-name">Spatial Linear Light Array</h3>
+            <p class="stream-subtext">Asymmetrical 45° optical refractor designed to eliminate monitor glare and panel
+              flicker.</p>
+          </div>
+
+          <div class="stream-col-specs">
+            <div class="stream-spec-unit">
+              <span class="spec-label">SPECTRUM</span>
+              <span class="spec-value">CRI 98+</span>
+            </div>
+            <div class="stream-spec-unit">
+              <span class="spec-label">KELVIN</span>
+              <span class="spec-value">2700-6500K</span>
+            </div>
+            <div class="stream-spec-unit">
+              <span class="spec-label">INTERFACE</span>
+              <span class="spec-value">USB-C</span>
+            </div>
+          </div>
+
+          <div class="stream-col-action">
+            <a href="error.html" class="btn btn-primary stream-btn">
+              <span>Procure</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Item 04 -->
+        <div class="stream-row" data-stream-item>
+          <div class="stream-col-id">
+            <span class="stream-index">04</span>
+            <span class="stream-tag">NRC-95</span>
+          </div>
+
+          <div class="stream-col-info">
+            <h3 class="stream-name">Hex Acoustic Dampening Panels</h3>
+            <p class="stream-subtext">High-density recycled polymer felt designed for studio echo and frequency
+              dispersion.</p>
+          </div>
+
+          <div class="stream-col-specs">
+            <div class="stream-spec-unit">
+              <span class="spec-label">COEFF</span>
+              <span class="spec-value">0.95 NRC</span>
+            </div>
+            <div class="stream-spec-unit">
+              <span class="spec-label">FIRE RATING</span>
+              <span class="spec-value">Class A</span>
+            </div>
+            <div class="stream-spec-unit">
+              <span class="spec-label">MOUNT</span>
+              <span class="spec-value">Magnetic</span>
+            </div>
+          </div>
+
+          <div class="stream-col-action">
+            <a href="error.html" class="btn btn-primary stream-btn">
+              <span>Procure</span>
               <i class="fa-solid fa-arrow-right"></i>
             </a>
           </div>
         </div>
       </div>
-
-      <!-- Right Scrolling Content -->
-      <div class="pipeline-scroll-col">
-
-        <!-- Step 1 -->
-        <div class="pipeline-card" data-pipeline-step>
-          <div class="step-num-pill">PHASE // 01</div>
-          <div class="step-icon-wrap">
-            <i class="fa-solid fa-cube"></i>
-          </div>
-          <h3 class="step-heading">Billet Extrusion &amp; 5-Axis CNC</h3>
-          <p class="step-text">
-            Solid billet 6061-T6 aluminium ingots undergo multi-axis precision CNC passes to achieve continuous structural rigidity with ±0.01mm internal tolerances.
-          </p>
-          <div class="step-meta-row">
-            <span><i class="fa-solid fa-microscope"></i> Laser Coordinate Inspection</span>
-            <span><i class="fa-solid fa-tag"></i> 6061-T6 Raw Ingot</span>
-          </div>
-        </div>
-
-        <!-- Step 2 -->
-        <div class="pipeline-card" data-pipeline-step>
-          <div class="step-num-pill">PHASE // 02</div>
-          <div class="step-icon-wrap">
-            <i class="fa-solid fa-wand-magic-sparkles"></i>
-          </div>
-          <h3 class="step-heading">Micro-Bead Blasting &amp; Hard Anodization</h3>
-          <p class="step-text">
-            Surfaces receive a uniform micro-glass bead blast followed by Type III hard anodization, creating an ultra-durable, glare-resistant matte surface shield.
-          </p>
-          <div class="step-meta-row">
-            <span><i class="fa-solid fa-layer-group"></i> 25µm Oxide Layer</span>
-            <span><i class="fa-solid fa-shield-halved"></i> Anti-Scratch Matrix</span>
-          </div>
-        </div>
-
-        <!-- Step 3 -->
-        <div class="pipeline-card" data-pipeline-step>
-          <div class="step-num-pill">PHASE // 03</div>
-          <div class="step-icon-wrap">
-            <i class="fa-solid fa-sliders"></i>
-          </div>
-          <h3 class="step-heading">Acoustic Isolation &amp; Gasket Integration</h3>
-          <p class="step-text">
-            High-density Poron gaskets and custom brass weight dampeners are seated to completely isolate vibration transfer across keyboard plates and cantilever arms.
-          </p>
-          <div class="step-meta-row">
-            <span><i class="fa-solid fa-wave-square"></i> Resonance Decoupled</span>
-            <span><i class="fa-solid fa-check-double"></i> 0.95 NRC Damping</span>
-          </div>
-        </div>
-
-        <!-- Step 4 -->
-        <div class="pipeline-card" data-pipeline-step>
-          <div class="step-num-pill">PHASE // 04</div>
-          <div class="step-icon-wrap">
-            <i class="fa-solid fa-gauge-high"></i>
-          </div>
-          <h3 class="step-heading">Dual-Actuator Telemetry &amp; Stress Pass</h3>
-          <p class="step-text">
-            Dual motorized lift columns undergo 10,000-cycle elevation stress cycles under 240 KG payload thresholds to calibrate silent motor harmonics below 35dB.
-          </p>
-          <div class="step-meta-row">
-            <span><i class="fa-solid fa-bolt"></i> 10K Continuous Cycles</span>
-            <span><i class="fa-solid fa-circle-check"></i> Quality Matrix Signed</span>
-          </div>
-        </div>
-
-      </div>
-
     </div>
-  </div>
-</section>
+  </section>
 
 
 
 
 
 
-<section class="clipped-matrix-section" id="hardware-matrix">
-  <div class="clipped-container">
-    <div class="clipped-header">
-      <div class="hud-badge" data-clip-reveal="badge">
-        <i class="fa-solid fa-draw-polygon"></i>
-        <span>POLYGONAL TELEMETRY // CORE MODULES</span>
-      </div>
-      <h2 class="clipped-title" data-clip-reveal="title">
-        Segmented Structural <span class="text-highlight">Architecture</span>
-      </h2>
-      <p class="clipped-desc" data-clip-reveal="desc">
-        Hover over the polygon nodes to morph dynamic geometry and reveal isolated mechanical subsystem metrics.
-      </p>
-    </div>
+  <section class="catalogue-final-section" id="catalogue-checkout">
+    <div class="final-cta-container">
+      <div class="final-cta-matrix" data-final-anim="matrix">
+        <div class="final-grid-backdrop"></div>
+        <div class="final-ambient-beam"></div>
 
-    <div class="clipped-grid">
-      <!-- Poly Card 1 -->
-      <div class="poly-card-container" data-clip-card>
-        <div class="poly-card-outer">
-          <div class="poly-card-inner">
-            <div class="poly-bg-grid"></div>
-            <div class="poly-content">
-              <div class="poly-header">
-                <span class="poly-hud-tag">NODE // 01</span>
-                <span class="poly-status"><i class="fa-solid fa-circle"></i> ACTIVE</span>
+        <div class="final-cta-content">
+          <div class="final-text-side">
+            <div class="hud-badge" data-final-anim="elem">
+              <i class="fa-solid fa-boxes-stacked"></i>
+              <span>CATALOGUE MATRIX // GLOBAL DISPATCH</span>
+            </div>
+
+            <h2 class="final-title" data-final-anim="elem">
+              Acquire Custom <br>
+              <span class="text-highlight">Hardware Form Factors</span>
+            </h2>
+
+            <p class="final-desc" data-final-anim="elem">
+              Ready to integrate custom anodized billets, acoustic decoupling arrays, or multi-axis chassis into your
+              infrastructure? Dispatch requests are processed with full telemetry tracking.
+            </p>
+
+            <div class="final-perks-row" data-final-anim="elem">
+              <div class="perk-item">
+                <i class="fa-solid fa-truck-fast"></i>
+                <span>Insured Freight Dispatch</span>
               </div>
-              <div class="poly-icon-box">
-                <i class="fa-solid fa-microchip"></i>
+              <div class="perk-item">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span>10-Year Frame Integrity</span>
               </div>
-              <h3 class="poly-heading">CNC Monolith Billet</h3>
-              <p class="poly-text">
-                Multi-axis chamfered joints with internal wire runs. Aerospace aluminium engineered to disperse mechanical stress across lateral load points.
-              </p>
-              <div class="poly-metrics">
-                <div class="poly-metric-item">
-                  <span class="p-val">6061-T6</span>
-                  <span class="p-lbl">ALLOY CODE</span>
-                </div>
-                <div class="poly-metric-item">
-                  <span class="p-val">0.02MM</span>
-                  <span class="p-lbl">TOLERANCE</span>
-                </div>
+              <div class="perk-item">
+                <i class="fa-solid fa-file-contract"></i>
+                <span>Full STEP/CAD Access</span>
               </div>
-              <a href="error.html" class="btn btn-primary poly-btn">
-                <span>View CAD Mesh</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
             </div>
           </div>
-        </div>
-      </div>
 
-      <!-- Poly Card 2 -->
-      <div class="poly-card-container" data-clip-card>
-        <div class="poly-card-outer">
-          <div class="poly-card-inner">
-            <div class="poly-bg-grid"></div>
-            <div class="poly-content">
-              <div class="poly-header">
-                <span class="poly-hud-tag">NODE // 02</span>
-                <span class="poly-status"><i class="fa-solid fa-circle"></i> ACTIVE</span>
-              </div>
-              <div class="poly-icon-box">
-                <i class="fa-solid fa-layer-group"></i>
-              </div>
-              <h3 class="poly-heading">Resonance Core Gaskets</h3>
-              <p class="poly-text">
-                Isolated Poron leaf-spring perimeter dampening eliminates vibrational resonance transfer between mechanical switches and worktops.
-              </p>
-              <div class="poly-metrics">
-                <div class="poly-metric-item">
-                  <span class="p-val">NRC 0.95</span>
-                  <span class="p-lbl">DAMPENING</span>
-                </div>
-                <div class="poly-metric-item">
-                  <span class="p-val">62G</span>
-                  <span class="p-lbl">ISOLATION</span>
-                </div>
-              </div>
-              <a href="error.html" class="btn btn-primary poly-btn">
-                <span>View Acoustic Log</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Poly Card 3 -->
-      <div class="poly-card-container" data-clip-card>
-        <div class="poly-card-outer">
-          <div class="poly-card-inner">
-            <div class="poly-bg-grid"></div>
-            <div class="poly-content">
-              <div class="poly-header">
-                <span class="poly-hud-tag">NODE // 03</span>
-                <span class="poly-status"><i class="fa-solid fa-circle"></i> ACTIVE</span>
-              </div>
-              <div class="poly-icon-box">
-                <i class="fa-solid fa-wave-square"></i>
-              </div>
-              <h3 class="poly-heading">Optical HUD Matrix</h3>
-              <p class="poly-text">
-                45° asymmetrical linear optical chamber casts focused, glare-free illuminance across high-density monitor setups and desk peripherals.
-              </p>
-              <div class="poly-metrics">
-                <div class="poly-metric-item">
-                  <span class="p-val">CRI 98+</span>
-                  <span class="p-lbl">SPECTRUM</span>
-                </div>
-                <div class="poly-metric-item">
-                  <span class="p-val">0%</span>
-                  <span class="p-lbl">GLARE REFLECT</span>
-                </div>
-              </div>
-              <a href="error.html" class="btn btn-primary poly-btn">
-                <span>View Lux Matrix</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
-            </div>
+          <div class="final-actions-side" data-final-anim="elem">
+            <a href="error.html" class="btn btn-primary final-btn-main">
+              <span>Proceed to Allocation</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="error.html" class="btn btn-secondary final-btn-sub">
+              <span>Download Spec Book (PDF)</span>
+              <i class="fa-solid fa-file-pdf"></i>
+            </a>
           </div>
         </div>
       </div>
     </div>
-  </div>
-</section>
-
-
-
-
-
-
-<section class="stream-section" id="stream-diagnostics">
-  <div class="stream-container">
-    <div class="stream-header">
-      <div class="hud-badge" data-stream-reveal="badge">
-        <i class="fa-solid fa-layer-group"></i>
-        <span>LINEAR FEED // HARDWARE TELEMETRY</span>
-      </div>
-      <h2 class="stream-title" data-stream-reveal="title">
-        Operational <span class="text-highlight">Subsystem Registry</span>
-      </h2>
-      <p class="stream-desc" data-stream-reveal="desc">
-        Continuous diagnostic feed of deployable workspace modules. Clean horizontal layout with live specs and routing.
-      </p>
-    </div>
-
-    <div class="stream-list">
-      <!-- Item 01 -->
-      <div class="stream-row" data-stream-item>
-        <div class="stream-col-id">
-          <span class="stream-index">01</span>
-          <span class="stream-tag">MK-IX BILLET</span>
-        </div>
-
-        <div class="stream-col-info">
-          <h3 class="stream-name">Cantilever Monolith Desks</h3>
-          <p class="stream-subtext">Solid 6061-T6 aerospace aluminium frame, dual-stage actuators, zero vibrational resonance.</p>
-        </div>
-
-        <div class="stream-col-specs">
-          <div class="stream-spec-unit">
-            <span class="spec-label">PAYLOAD</span>
-            <span class="spec-value">240 KG</span>
-          </div>
-          <div class="stream-spec-unit">
-            <span class="spec-label">ACOUSTICS</span>
-            <span class="spec-value">&lt;35 dB</span>
-          </div>
-          <div class="stream-spec-unit">
-            <span class="spec-label">TOLERANCE</span>
-            <span class="spec-value">±0.01mm</span>
-          </div>
-        </div>
-
-        <div class="stream-col-action">
-          <a href="error.html" class="btn btn-primary stream-btn">
-            <span>Procure</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Item 02 -->
-      <div class="stream-row" data-stream-item>
-        <div class="stream-col-id">
-          <span class="stream-index">02</span>
-          <span class="stream-tag yellow">TACTILE-65</span>
-        </div>
-
-        <div class="stream-col-info">
-          <h3 class="stream-name">Tactile Core Gasket Unit</h3>
-          <p class="stream-subtext">FR4 mounting plate, Poron acoustic dampening foam, factory-lubed linear switches.</p>
-        </div>
-
-        <div class="stream-col-specs">
-          <div class="stream-spec-unit">
-            <span class="spec-label">POLLING</span>
-            <span class="spec-value">1000 Hz</span>
-          </div>
-          <div class="spec-unit">
-            <span class="spec-label">LATENCY</span>
-            <span class="spec-value">0.1 ms</span>
-          </div>
-          <div class="stream-spec-unit">
-            <span class="spec-label">FORCE</span>
-            <span class="spec-value">62g</span>
-          </div>
-        </div>
-
-        <div class="stream-col-action">
-          <a href="error.html" class="btn btn-primary stream-btn">
-            <span>Procure</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Item 03 -->
-      <div class="stream-row" data-stream-item>
-        <div class="stream-col-id">
-          <span class="stream-index">03</span>
-          <span class="stream-tag purple">OPTIC-HUD</span>
-        </div>
-
-        <div class="stream-col-info">
-          <h3 class="stream-name">Spatial Linear Light Array</h3>
-          <p class="stream-subtext">Asymmetrical 45° optical refractor designed to eliminate monitor glare and panel flicker.</p>
-        </div>
-
-        <div class="stream-col-specs">
-          <div class="stream-spec-unit">
-            <span class="spec-label">SPECTRUM</span>
-            <span class="spec-value">CRI 98+</span>
-          </div>
-          <div class="stream-spec-unit">
-            <span class="spec-label">KELVIN</span>
-            <span class="spec-value">2700-6500K</span>
-          </div>
-          <div class="stream-spec-unit">
-            <span class="spec-label">INTERFACE</span>
-            <span class="spec-value">USB-C</span>
-          </div>
-        </div>
-
-        <div class="stream-col-action">
-          <a href="error.html" class="btn btn-primary stream-btn">
-            <span>Procure</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
-      </div>
-
-      <!-- Item 04 -->
-      <div class="stream-row" data-stream-item>
-        <div class="stream-col-id">
-          <span class="stream-index">04</span>
-          <span class="stream-tag">NRC-95</span>
-        </div>
-
-        <div class="stream-col-info">
-          <h3 class="stream-name">Hex Acoustic Dampening Panels</h3>
-          <p class="stream-subtext">High-density recycled polymer felt designed for studio echo and frequency dispersion.</p>
-        </div>
-
-        <div class="stream-col-specs">
-          <div class="stream-spec-unit">
-            <span class="spec-label">COEFF</span>
-            <span class="spec-value">0.95 NRC</span>
-          </div>
-          <div class="stream-spec-unit">
-            <span class="spec-label">FIRE RATING</span>
-            <span class="spec-value">Class A</span>
-          </div>
-          <div class="stream-spec-unit">
-            <span class="spec-label">MOUNT</span>
-            <span class="spec-value">Magnetic</span>
-          </div>
-        </div>
-
-        <div class="stream-col-action">
-          <a href="error.html" class="btn btn-primary stream-btn">
-            <span>Procure</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-
-
-
-
-<section class="catalogue-final-section" id="catalogue-checkout">
-  <div class="final-cta-container">
-    <div class="final-cta-matrix" data-final-anim="matrix">
-      <div class="final-grid-backdrop"></div>
-      <div class="final-ambient-beam"></div>
-
-      <div class="final-cta-content">
-        <div class="final-text-side">
-          <div class="hud-badge" data-final-anim="elem">
-            <i class="fa-solid fa-boxes-stacked"></i>
-            <span>CATALOGUE MATRIX // GLOBAL DISPATCH</span>
-          </div>
-
-          <h2 class="final-title" data-final-anim="elem">
-            Acquire Custom <br>
-            <span class="text-highlight">Hardware Form Factors</span>
-          </h2>
-
-          <p class="final-desc" data-final-anim="elem">
-            Ready to integrate custom anodized billets, acoustic decoupling arrays, or multi-axis chassis into your infrastructure? Dispatch requests are processed with full telemetry tracking.
-          </p>
-
-          <div class="final-perks-row" data-final-anim="elem">
-            <div class="perk-item">
-              <i class="fa-solid fa-truck-fast"></i>
-              <span>Insured Freight Dispatch</span>
-            </div>
-            <div class="perk-item">
-              <i class="fa-solid fa-shield-halved"></i>
-              <span>10-Year Frame Integrity</span>
-            </div>
-            <div class="perk-item">
-              <i class="fa-solid fa-file-contract"></i>
-              <span>Full STEP/CAD Access</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="final-actions-side" data-final-anim="elem">
-          <a href="error.html" class="btn btn-primary final-btn-main">
-            <span>Proceed to Allocation</span>
-            <i class="fa-solid fa-arrow-right"></i>
-          </a>
-          <a href="error.html" class="btn btn-secondary final-btn-sub">
-            <span>Download Spec Book (PDF)</span>
-            <i class="fa-solid fa-file-pdf"></i>
-          </a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+  </section>
 
 
 

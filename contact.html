@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Office Supply Store</title>
+
+  <!-- Google Fonts -->
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="icon" href="./assets/logo.webp">
+  <link rel="stylesheet" href="root.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="contact.css">
+
+
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" data-nav-link>
+        <img src="./assets/logo 6.webp" alt="logo" height="50px" width="150px">
+      </a>
+
+      <nav class="nav-desktop">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active" data-nav-link>Home</a></li>
+          <li><a href="catalog.html" class="nav-link" data-nav-link>Catalogue</a></li>
+          <li><a href="ergon.html" class="nav-link" data-nav-link>Ergonomics</a></li>
+          <li><a href="hardware.html" class="nav-link" data-nav-link>Hardware Grid</a></li>
+          <li><a href="contact.html" class="nav-link" data-nav-link>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="auth.html" class="btn btn-primary header-cta" data-nav-link>
+          <span>Log In</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="bar bar-top"></span>
+          <span class="bar bar-mid"></span>
+          <span class="bar bar-bot"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="mobile-drawer-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link active" data-nav-link>Home</a></li>
+          <li><a href="catalog.html" class="mobile-nav-link" data-nav-link>Catalogue</a></li>
+          <li><a href="ergon.html" class="mobile-nav-link" data-nav-link>Ergonomics</a></li>
+          <li><a href="hardware.html" class="mobile-nav-link" data-nav-link>Hardware Grid</a></li>
+          <li><a href="contact.html" class="mobile-nav-link" data-nav-link>Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <a href="auth.html" class="btn btn-primary" style="width: 100%;" data-nav-link>
+            <span>Log IN</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+
+
+
+
+  <section class="contact-intro-section" id="contact-intro">
+    <div class="contact-bg-cover"></div>
+    <div class="contact-gradient-overlay"></div>
+    <div class="contact-grid-overlay"></div>
+
+    <div class="contact-intro-container">
+      <div class="contact-intro-content">
+        <div class="hud-badge" data-contact-anim="badge">
+          <i class="fa-solid fa-headset"></i>
+          <span>COMMUNICATION RELAY // PROTOCOL REACH</span>
+        </div>
+
+        <h1 class="contact-intro-title" data-contact-anim="title">
+          Direct Hardware <br>
+          <span class="text-highlight">Telemetry &amp; Dispatch Line</span>
+        </h1>
+
+        <p class="contact-intro-desc" data-contact-anim="desc">
+          Connect directly with our engineering, procurement, and bespoke fabrication teams. We review CAD blueprints,
+          enterprise fleet orders, and custom machining requests.
+        </p>
+
+        <!-- Communication Channels Strip -->
+        <div class="contact-relay-strip" data-contact-anim="strip">
+          <div class="relay-node">
+            <div class="relay-icon"><i class="fa-solid fa-bolt"></i></div>
+            <div class="relay-meta">
+              <span class="relay-label">RESPONSE LATENCY</span>
+              <span class="relay-value">&lt; 2 Hours</span>
+            </div>
+          </div>
+
+          <div class="relay-node">
+            <div class="relay-icon"><i class="fa-solid fa-file-code"></i></div>
+            <div class="relay-meta">
+              <span class="relay-label">CAD SPEC FORMATS</span>
+              <span class="relay-value">STEP / DWG / IGES</span>
+            </div>
+          </div>
+
+          <div class="relay-node">
+            <div class="relay-icon"><i class="fa-solid fa-satellite-dish"></i></div>
+            <div class="relay-meta">
+              <span class="relay-label">DIRECT DISPATCH</span>
+              <span class="relay-value">Global Logistics</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <section class="contact-workbench-section" id="contact-form-section">
+    <div class="contact-workbench-container">
+
+      <!-- Left Column: Direct Channels -->
+      <div class="contact-channels-col" data-contact-reveal="channels">
+        <div class="hud-badge">
+          <i class="fa-solid fa-tower-broadcast"></i>
+          <span>COMMUNICATION NODES // GLOBAL HUBS</span>
+        </div>
+
+        <h2 class="channels-title">
+          Direct Hardware <br>
+          <span class="text-highlight">Dispatch &amp; Support</span>
+        </h2>
+
+        <p class="channels-desc">
+          Select an authorized channel for rapid ticket triage, custom CNC fabrication quotes, or enterprise setup
+          allocations.
+        </p>
+
+        <div class="channels-list">
+          <!-- Node 1 -->
+          <div class="channel-card">
+            <div class="channel-icon-wrap">
+              <i class="fa-solid fa-envelope-open-text"></i>
+            </div>
+            <div class="channel-info">
+              <span class="channel-lbl">DIRECT BLUEPRINT INGESTION</span>
+              <a href="error.html" class="channel-val">telemetry@workspacematrix.com</a>
+              <span class="channel-sub">PGP Key ID: 0x4F92B81A</span>
+            </div>
+          </div>
+
+          <!-- Node 2 -->
+          <div class="channel-card">
+            <div class="channel-icon-wrap yellow">
+              <i class="fa-solid fa-phone-volume"></i>
+            </div>
+            <div class="channel-info">
+              <span class="channel-lbl yellow">ENTERPRISE ALLOCATION HOTLINE</span>
+              <a href="error.html" class="channel-val">+1 (800) 555-0199</a>
+              <span class="channel-sub">Mon–Fri: 08:00 – 18:00 UTC</span>
+            </div>
+          </div>
+
+          <!-- Node 3 -->
+          <div class="channel-card">
+            <div class="channel-icon-wrap purple">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div class="channel-info">
+              <span class="channel-lbl purple">PRECISION FABRICATION ATELIER</span>
+              <span class="channel-val">742 Kinetic Blvd, Suite 09</span>
+              <span class="channel-sub">Industrial Sector, CA 94107</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Interactive Terminal Ingestion Form -->
+      <div class="contact-form-col" data-contact-reveal="form">
+        <div class="terminal-form-card">
+          <div class="terminal-header">
+            <div class="terminal-dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="terminal-title">INGESTION_PROTOCOL_v4.2</span>
+          </div>
+
+          <form class="terminal-form" id="telemetry-form" novalidate>
+            <div class="form-grid">
+
+              <!-- Operator Name (Alphabets Only) -->
+              <div class="form-group" id="fg-name">
+                <label for="contact-name" class="form-label">OPERATOR // FULL NAME</label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-user input-icon"></i>
+                  <input type="text" id="contact-name" name="name" class="form-control"
+                    placeholder="Alphabets only (e.g. Alex Mercer)" autocomplete="off">
+                </div>
+                <span class="field-error-msg" id="err-name"></span>
+              </div>
+
+              <!-- Telemetry Email -->
+              <div class="form-group" id="fg-email">
+                <label for="contact-email" class="form-label">TELEMETRY // WORK EMAIL</label>
+                <div class="input-wrap">
+                  <i class="fa-solid fa-at input-icon"></i>
+                  <input type="email" id="contact-email" name="email" class="form-control" placeholder="alex@domain.com"
+                    autocomplete="off">
+                </div>
+                <span class="field-error-msg" id="err-email"></span>
+              </div>
+
+              <!-- Custom Custom-Dropdown / Accordion Matrix (No <select>) -->
+              <div class="form-group full-width" id="fg-inquiry">
+                <label class="form-label">INQUIRY TYPE // CUSTOM SELECTOR</label>
+                <div class="custom-dropdown-container" id="custom-inquiry-box">
+                  <input type="hidden" id="selected-inquiry-val" name="inquiry_type" value="">
+                  <button type="button" class="custom-dropdown-trigger" id="dropdown-trigger-btn">
+                    <span class="trigger-text" id="dropdown-current-label">Select routing target...</span>
+                    <i class="fa-solid fa-chevron-down trigger-arrow"></i>
+                  </button>
+
+                  <div class="custom-dropdown-list" id="dropdown-items-list">
+                    <div class="custom-dropdown-option" data-val="cad_cnc">
+                      <i class="fa-solid fa-cube opt-icon"></i>
+                      <span>Custom CAD / CNC Billet Milling</span>
+                    </div>
+                    <div class="custom-dropdown-option" data-val="enterprise_fleet">
+                      <i class="fa-solid fa-truck-ramp-box opt-icon"></i>
+                      <span>Enterprise Workspace Fleet Deployment</span>
+                    </div>
+                    <div class="custom-dropdown-option" data-val="ergonomics_audit">
+                      <i class="fa-solid fa-person-running opt-icon"></i>
+                      <span>Biomechanical Workspace Audit</span>
+                    </div>
+                    <div class="custom-dropdown-option" data-val="hardware_support">
+                      <i class="fa-solid fa-microchip opt-icon"></i>
+                      <span>Hardware Telemetry &amp; Actuator Support</span>
+                    </div>
+                  </div>
+                </div>
+                <span class="field-error-msg" id="err-inquiry"></span>
+              </div>
+
+              <!-- Specification Message -->
+              <div class="form-group full-width" id="fg-msg">
+                <label for="contact-msg" class="form-label">SPECIFICATION DETAILS // MESSAGE LOG</label>
+                <div class="input-wrap">
+                  <textarea id="contact-msg" name="message" class="form-control textarea-control" rows="4"
+                    placeholder="Detail component dimensions, CAD tolerance requirements, or deployment schedule..."></textarea>
+                </div>
+                <span class="field-error-msg" id="err-msg"></span>
+              </div>
+
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary form-submit-btn" id="submit-telemetry-btn">
+                <span>Transmit Telemetry Dispatch</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+
+  <section class="contact-leads-section" id="dispatch-leads">
+    <div class="contact-leads-container">
+      <div class="contact-leads-header">
+        <div class="hud-badge" data-team-reveal="badge">
+          <i class="fa-solid fa-users-gear"></i>
+          <span>DIRECT PERSONNEL // TELEMETRY DIRECTORS</span>
+        </div>
+        <h2 class="contact-leads-title" data-team-reveal="title">
+          Engineering &amp; <span class="text-highlight">Dispatch Leads</span>
+        </h2>
+        <p class="contact-leads-desc" data-team-reveal="desc">
+          Direct points of contact for structural CNC milling, biomechanical acoustic validation, and global procurement
+          routing.
+        </p>
+      </div>
+
+      <div class="leads-grid">
+        <!-- Person 1 -->
+        <div class="lead-profile-card" data-team-card>
+          <div class="lead-avatar-wrap">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=80"
+              alt="Elena Vance" class="lead-avatar-img">
+            <span class="lead-status-pill"><i class="fa-solid fa-circle"></i> ACTIVE</span>
+          </div>
+          <div class="lead-info">
+            <span class="lead-division">HEAD OF HARDWARE CNC</span>
+            <h3 class="lead-name">Elena Vance</h3>
+            <p class="lead-bio">Oversees 5-axis billet milling pipelines, micro-bead anodization, and dimensional
+              aerospace CAD verification.</p>
+            <div class="lead-meta-row">
+              <a href="error.html" class="lead-contact-link">
+                <i class="fa-solid fa-envelope"></i>
+                <span>e.vance@workspacematrix.com</span>
+              </a>
+              <a href="error.html" class="lead-contact-link">
+                <i class="fa-solid fa-phone"></i>
+                <span>Ext. 402</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Person 2 -->
+        <div class="lead-profile-card" data-team-card>
+          <div class="lead-avatar-wrap">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80"
+              alt="Marcus Thorne" class="lead-avatar-img">
+            <span class="lead-status-pill yellow"><i class="fa-solid fa-circle"></i> ACTIVE</span>
+          </div>
+          <div class="lead-info">
+            <span class="lead-division yellow">BIOMECHANICAL ARCHITECT</span>
+            <h3 class="lead-name">Marcus Thorne</h3>
+            <p class="lead-bio">Directs spinal kinematics research, optical lux calibration, and Poron gasket vibration
+              dampening protocols.</p>
+            <div class="lead-meta-row">
+              <a href="error.html" class="lead-contact-link">
+                <i class="fa-solid fa-envelope"></i>
+                <span>m.thorne@workspacematrix.com</span>
+              </a>
+              <a href="error.html" class="lead-contact-link">
+                <i class="fa-solid fa-phone"></i>
+                <span>Ext. 405</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Person 3 -->
+        <div class="lead-profile-card" data-team-card>
+          <div class="lead-avatar-wrap">
+            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80"
+              alt="Sarah Chen" class="lead-avatar-img">
+            <span class="lead-status-pill purple"><i class="fa-solid fa-circle"></i> ACTIVE</span>
+          </div>
+          <div class="lead-info">
+            <span class="lead-division purple">GLOBAL ENTERPRISE LOGISTICS</span>
+            <h3 class="lead-name">Sarah Chen</h3>
+            <p class="lead-bio">Manages high-volume fleet allocation schedules, bonded freight routing, and corporate
+              deployment agreements.</p>
+            <div class="lead-meta-row">
+              <a href="error.html" class="lead-contact-link">
+                <i class="fa-solid fa-envelope"></i>
+                <span>s.chen@workspacematrix.com</span>
+              </a>
+              <a href="error.html" class="lead-contact-link">
+                <i class="fa-solid fa-phone"></i>
+                <span>Ext. 412</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <section class="classy-concierge-section" id="executive-concierge">
+    <div class="concierge-container">
+
+      <!-- Editorial Header -->
+      <div class="concierge-header">
+        <div class="hud-badge" data-concierge-reveal="badge">
+          <i class="fa-solid fa-crown"></i>
+          <span>BESPOKE ENGAGEMENT // PRIVATE ATELIER</span>
+        </div>
+        <h2 class="concierge-title" data-concierge-reveal="title">
+          Executive Concierge &amp; <br>
+          <span class="text-highlight">Custom Studio Inquiries</span>
+        </h2>
+        <p class="concierge-desc" data-concierge-reveal="desc">
+          For enterprise workspace buildouts exceeding 50+ stations, bespoke architectural millwork, or non-standard
+          anodization runs, connect through our private executive desk.
+        </p>
+      </div>
+
+      <!-- Editorial Classy Split Grid -->
+      <div class="concierge-layout-grid">
+
+        <!-- Left Visual Card -->
+        <div class="concierge-visual-card" data-concierge-reveal="visual">
+          <div class="visual-media-box">
+            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80"
+              alt="Executive Workspace Suite" class="concierge-bg-photo">
+            <div class="visual-gradient-shield"></div>
+            <div class="visual-top-tag">GLOBAL DISPATCH // SUITE 01</div>
+
+            <div class="visual-card-footer">
+              <h3 class="visual-footer-title">Bespoke Workspace Curation</h3>
+              <p class="visual-footer-text">
+                Direct liaison with principal industrial designers, material engineers, and private logistics couriers.
+              </p>
+              <div class="visual-meta-points">
+                <span><i class="fa-solid fa-lock"></i> Strict NDA Protocol</span>
+                <span><i class="fa-solid fa-clock"></i> 24h Executive Reply</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Editorial Pillars -->
+        <div class="concierge-details-col">
+
+          <div class="concierge-pillar" data-concierge-reveal="pillar">
+            <div class="pillar-roman">I</div>
+            <div class="pillar-body">
+              <span class="pillar-tag">ARCHITECTURE CONSULTATION</span>
+              <h4 class="pillar-name">Spatial Biomechanics &amp; CAD Audits</h4>
+              <p class="pillar-text">
+                Our engineering team analyzes your floorplans to calculate exact focal angles, optical glare reduction
+                arcs, and vibration damping floorloads.
+              </p>
+              <a href="error.html" class="pillar-link">
+                <span>Request CAD Floorplan Review</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="concierge-pillar" data-concierge-reveal="pillar">
+            <div class="pillar-roman yellow">II</div>
+            <div class="pillar-body">
+              <span class="pillar-tag yellow">BESPOKE MATERIALS</span>
+              <h4 class="pillar-name">Limited Anodization &amp; Rare Finishes</h4>
+              <p class="pillar-text">
+                Commission bespoke finishes including midnight slate, raw blasted bronze, copper PVD coatings, and
+                custom-etched serial monograms.
+              </p>
+              <a href="error.html" class="pillar-link">
+                <span>Inquire Material Palette</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="concierge-pillar" data-concierge-reveal="pillar">
+            <div class="pillar-roman purple">III</div>
+            <div class="pillar-body">
+              <span class="pillar-tag purple">WHITE-GLOVE LOGISTICS</span>
+              <h4 class="pillar-name">Direct In-Suite Assembly &amp; Calibration</h4>
+              <p class="pillar-text">
+                Dedicated installation technicians oversee crate unboxing, precision frame leveling, cable housing
+                routing, and actuator stress-testing on-site.
+              </p>
+              <a href="error.html" class="pillar-link">
+                <span>Schedule White-Glove Transit</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Bottom Atelier Banner -->
+      <div class="concierge-cta-strip" data-concierge-reveal="strip">
+        <div class="strip-left">
+          <span class="strip-badge">EXCLUSIVE CHANNEL</span>
+          <h4 class="strip-heading">Direct Priority Line for Enterprise Architects</h4>
+        </div>
+        <div class="strip-actions">
+          <a href="error.html" class="btn btn-primary">
+            <i class="fa-solid fa-phone"></i>
+            <span>Contact (+1 800 555-0188)</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+
+
+
+  <section class="contact-final-section" id="final-dispatch-matrix">
+  <div class="contact-final-container">
+    <div class="contact-final-shell" data-contact-final="shell">
+      <div class="final-grid-ambient"></div>
+      <div class="final-glow-beam"></div>
+
+      <div class="contact-final-wrapper">
+        <div class="contact-final-info">
+          <div class="hud-badge" data-contact-final="elem">
+            <i class="fa-solid fa-satellite-dish"></i>
+            <span>GLOBAL DISPATCH // LIVE TELEMETRY</span>
+          </div>
+
+          <h2 class="contact-final-title" data-contact-final="elem">
+            Ready to Initialize Your <br>
+            <span class="text-highlight">Workspace Fleet Matrix?</span>
+          </h2>
+
+          <p class="contact-final-desc" data-contact-final="elem">
+            All requests are assigned a direct telemetry tracking ID and assigned to an authorized hardware lead within 2 operational hours.
+          </p>
+
+          <div class="contact-guarantees-row" data-contact-final="elem">
+            <div class="guarantee-node">
+              <i class="fa-solid fa-shield-check"></i>
+              <span>ISO 9001 Tolerance Proof</span>
+            </div>
+            <div class="guarantee-node">
+              <i class="fa-solid fa-bolt-lightning"></i>
+              <span>Rapid Ticket Escalation</span>
+            </div>
+            <div class="guarantee-node">
+              <i class="fa-solid fa-plane-departure"></i>
+              <span>Insured Crate Freight</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-final-action-box" data-contact-final="elem">
+          <a href="error.html" class="btn btn-primary final-contact-btn">
+            <span>Direct Portal Allocation</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="error.html" class="btn btn-secondary final-contact-btn">
+            <span>Call Hardware Support Line</span>
+            <i class="fa-solid fa-phone"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+  <!-- Font Awesome CDN in <head> -->
+
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-main">
+        <div class="footer-col brand-col">
+          <a href="index.html" class="brand-logo" data-nav-link>
+            <img src="./assets/logo 6.webp" alt="logo" height="50px" width="150px">
+          </a>
+          <p class="footer-bio">
+            Next-generation workspace hardware and ergonomic architectural artifacts tailored for high-output
+            engineering environments.
+          </p>
+          <div class="footer-socials">
+            <a href="error.html" class="social-link" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+            <a href="error.html" class="social-link" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="error.html" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="error.html" class="social-link" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h6 class="footer-heading">Navigation</h6>
+          <ul class="footer-nav">
+            <li><a href="index.html" class="footer-link active" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Home</a></li>
+            <li><a href="catalog.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Catalogue</a></li>
+            <li><a href="ergon.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Ergonomics</a></li>
+            <li><a href="hardware.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Hardware
+                Grid</a></li>
+            <li><a href="contact.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Contact</a></li>
+            <li><a href="auth.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Log In</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h6 class="footer-heading">Solutions</h6>
+          <ul class="footer-nav">
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Monolith Desks</a>
+            </li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Kinetic Tactile
+                Cores</a></li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Acoustic Panels</a>
+            </li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Spatial Optical
+                HUD</a></li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Custom Machining</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col newsletter-col">
+          <h6 class="footer-heading">System Feed</h6>
+          <p class="footer-newsletter-text">Subscribe for raw technical teardowns, firmware notes, and hardware drops.
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <div class="input-wrapper">
+              <i class="fa-regular fa-envelope input-icon"></i>
+              <input type="email" id="newsletter-email" placeholder="terminal@domain.io" required>
+            </div>
+            <button type="submit" class="btn btn-primary newsletter-btn">
+              <span>Sync</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <i class="fa-regular fa-copyright"></i> 2026 APEX.SYS Architecture Inc. All hardware specifications reserved.
+        </div>
+        <div class="footer-bottom-links">
+          <a href="error.html">Privacy Protocol</a>
+          <a href="error.html">Terms of Hardware</a>
+          <a href="error.html">Security Matrix</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="./script.js"></script>
+  <script>
+
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof gsap !== 'undefined') {
+        const tl = gsap.timeline({defaults: {ease: 'power3.out'}});
+
+        tl.fromTo('[data-contact-anim="badge"]',
+          {y: -20, opacity: 0},
+          {y: 0, opacity: 1, duration: 0.6}
+        );
+
+        tl.fromTo('[data-contact-anim="title"]',
+          {y: 30, opacity: 0},
+          {y: 0, opacity: 1, duration: 0.8},
+          '-=0.4'
+        );
+
+        tl.fromTo('[data-contact-anim="desc"]',
+          {y: 20, opacity: 0},
+          {y: 0, opacity: 1, duration: 0.7},
+          '-=0.5'
+        );
+
+        tl.fromTo('[data-contact-anim="strip"]',
+          {y: 25, opacity: 0},
+          {y: 0, opacity: 1, duration: 0.75},
+          '-=0.4'
+        );
+      }
+    });
+
+
+
+
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const form = document.getElementById('telemetry-form');
+      const nameInput = document.getElementById('contact-name');
+      const emailInput = document.getElementById('contact-email');
+      const msgInput = document.getElementById('contact-msg');
+
+      // Custom Dropdown Elements
+      const dropdownBox = document.getElementById('custom-inquiry-box');
+      const dropdownTrigger = document.getElementById('dropdown-trigger-btn');
+      const dropdownCurrentLabel = document.getElementById('dropdown-current-label');
+      const dropdownHiddenVal = document.getElementById('selected-inquiry-val');
+      const dropdownOptions = document.querySelectorAll('.custom-dropdown-option');
+
+      // Error Containers
+      const fgName = document.getElementById('fg-name');
+      const fgEmail = document.getElementById('fg-email');
+      const fgInquiry = document.getElementById('fg-inquiry');
+      const fgMsg = document.getElementById('fg-msg');
+
+      const errName = document.getElementById('err-name');
+      const errEmail = document.getElementById('err-email');
+      const errInquiry = document.getElementById('err-inquiry');
+      const errMsg = document.getElementById('err-msg');
+
+      // Regex Patterns
+      const namePattern = /^[A-Za-z\s]+$/;
+      const emailPattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+      // 1. Handle Custom Dropdown Toggle
+      dropdownTrigger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        dropdownBox.classList.toggle('open');
+      });
+
+      // Select Option Handler
+      dropdownOptions.forEach((opt) => {
+        opt.addEventListener('click', () => {
+          dropdownOptions.forEach((o) => o.classList.remove('active'));
+          opt.classList.add('active');
+
+          const val = opt.getAttribute('data-val');
+          const text = opt.querySelector('span').textContent;
+
+          dropdownHiddenVal.value = val;
+          dropdownCurrentLabel.textContent = text;
+          dropdownCurrentLabel.classList.add('selected');
+
+          dropdownBox.classList.remove('open');
+          clearError(fgInquiry, errInquiry);
+        });
+      });
+
+      // Close dropdown on outside click
+      document.addEventListener('click', (e) => {
+        if (!dropdownBox.contains(e.target)) {
+          dropdownBox.classList.remove('open');
+        }
+      });
+
+      // 2. Realtime Alphabets-only enforce & filter for Name
+      nameInput.addEventListener('input', () => {
+        if (nameInput.value.trim() !== '') {
+          if (!namePattern.test(nameInput.value)) {
+            showError(fgName, errName, 'INVALID FORMAT: Alphabets and spaces only.');
+          } else {
+            clearError(fgName, errName);
+          }
+        } else {
+          clearError(fgName, errName);
+        }
+      });
+
+      // Realtime Email validation
+      emailInput.addEventListener('input', () => {
+        if (emailInput.value.trim() !== '') {
+          if (!emailPattern.test(emailInput.value.trim())) {
+            showError(fgEmail, errEmail, 'INVALID FORMAT: Enter a valid email (e.g. name@domain.com).');
+          } else {
+            clearError(fgEmail, errEmail);
+          }
+        } else {
+          clearError(fgEmail, errEmail);
+        }
+      });
+
+      // Realtime Message validation
+      msgInput.addEventListener('input', () => {
+        if (msgInput.value.trim().length >= 10) {
+          clearError(fgMsg, errMsg);
+        }
+      });
+
+      // Helpers
+      function showError(group, errorSpan, message) {
+        group.classList.add('has-error');
+        errorSpan.textContent = message;
+      }
+
+      function clearError(group, errorSpan) {
+        group.classList.remove('has-error');
+        errorSpan.textContent = '';
+      }
+
+      // 3. Form Submit Validation & Routing
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        let isValid = true;
+
+        // Validate Name
+        const nameVal = nameInput.value.trim();
+        if (nameVal === '') {
+          showError(fgName, errName, 'REQUIRED: Operator name cannot be empty.');
+          isValid = false;
+        } else if (!namePattern.test(nameVal)) {
+          showError(fgName, errName, 'INVALID FORMAT: Alphabets only permitted.');
+          isValid = false;
+        } else {
+          clearError(fgName, errName);
+        }
+
+        // Validate Email
+        const emailVal = emailInput.value.trim();
+        if (emailVal === '') {
+          showError(fgEmail, errEmail, 'REQUIRED: Work email cannot be empty.');
+          isValid = false;
+        } else if (!emailPattern.test(emailVal)) {
+          showError(fgEmail, errEmail, 'INVALID FORMAT: Enter a valid email format.');
+          isValid = false;
+        } else {
+          clearError(fgEmail, errEmail);
+        }
+
+        // Validate Custom Dropdown
+        const inquiryVal = dropdownHiddenVal.value.trim();
+        if (!inquiryVal) {
+          showError(fgInquiry, errInquiry, 'REQUIRED: Please select an inquiry routing node.');
+          isValid = false;
+        } else {
+          clearError(fgInquiry, errInquiry);
+        }
+
+        // Validate Message Log
+        const msgVal = msgInput.value.trim();
+        if (msgVal === '') {
+          showError(fgMsg, errMsg, 'REQUIRED: Message specifications cannot be empty.');
+          isValid = false;
+        } else if (msgVal.length < 10) {
+          showError(fgMsg, errMsg, 'TOO SHORT: Minimum 10 characters required.');
+          isValid = false;
+        } else {
+          clearError(fgMsg, errMsg);
+        }
+
+        // 4. If Valid -> Clear All Fields & Redirect to error.html
+        if (isValid) {
+          form.reset();
+          nameInput.value = '';
+          emailInput.value = '';
+          msgInput.value = '';
+          dropdownHiddenVal.value = '';
+          dropdownCurrentLabel.textContent = 'Select routing target...';
+          dropdownCurrentLabel.classList.remove('selected');
+          dropdownOptions.forEach((o) => o.classList.remove('active'));
+
+          window.location.href = 'error.html';
+        }
+      });
+
+      // GSAP Animations
+      if (typeof gsap !== 'undefined') {
+        if (typeof ScrollTrigger !== 'undefined') {
+          gsap.registerPlugin(ScrollTrigger);
+        }
+
+        gsap.fromTo('[data-contact-reveal="channels"]',
+          {y: 35, opacity: 0},
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.8,
+            ease: 'power3.out',
+            scrollTrigger: {
+              trigger: '.contact-workbench-section',
+              start: 'top 85%',
+              toggleActions: 'play none none none'
+            }
+          }
+        );
+
+        gsap.fromTo('[data-contact-reveal="form"]',
+          {scale: 0.96, opacity: 0, y: 40},
+          {
+            scale: 1,
+            opacity: 1,
+            y: 0,
+            duration: 0.85,
+            ease: 'power3.out',
+            delay: 0.15,
+            scrollTrigger: {
+              trigger: '.contact-workbench-section',
+              start: 'top 85%',
+              toggleActions: 'play none none none'
+            }
+          }
+        );
+      }
+    });
+
+
+
+
+
+    document.addEventListener('DOMContentLoaded', () => {
+      if (typeof gsap !== 'undefined') {
+        if (typeof ScrollTrigger !== 'undefined') {
+          gsap.registerPlugin(ScrollTrigger);
+        }
+
+        gsap.fromTo('[data-team-reveal="badge"]',
+          {y: -20, opacity: 0},
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.6,
+            ease: 'power3.out',
+            scrollTrigger: {
+              trigger: '.contact-leads-header',
+              start: 'top 85%'
+            }
+          }
+        );
+
+        gsap.fromTo('[data-team-reveal="title"]',
+          {y: 30, opacity: 0},
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.8,
+            ease: 'power3.out',
+            delay: 0.1,
+            scrollTrigger: {
+              trigger: '.contact-leads-header',
+              start: 'top 85%'
+            }
+          }
+        );
+
+        gsap.fromTo('[data-team-reveal="desc"]',
+          {y: 20, opacity: 0},
+          {
+            y: 0,
+            opacity: 1,
+            duration: 0.8,
+            ease: 'power3.out',
+            delay: 0.2,
+            scrollTrigger: {
+              trigger: '.contact-leads-header',
+              start: 'top 85%'
+            }
+          }
+        );
+
+        gsap.utils.toArray('[data-team-card]').forEach((card, index) => {
+          gsap.fromTo(card,
+            {y: 40, opacity: 0},
+            {
+              y: 0,
+              opacity: 1,
+              duration: 0.75,
+              ease: 'power3.out',
+              delay: index * 0.15,
+              scrollTrigger: {
+                trigger: card,
+                start: 'top 90%',
+                toggleActions: 'play none none none'
+              }
+            }
+          );
+        });
+      }
+    });
+
+
+
+
+
+
+    document.addEventListener('DOMContentLoaded', () => {
+  if (typeof gsap !== 'undefined') {
+    if (typeof ScrollTrigger !== 'undefined') {
+      gsap.registerPlugin(ScrollTrigger);
+    }
+
+    gsap.fromTo('[data-concierge-reveal="badge"]', 
+      { y: -20, opacity: 0 },
+      {
+        y: 0,
+        opacity: 1,
+        duration: 0.6,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: '.concierge-header',
+          start: 'top 85%'
+        }
+      }
+    );
+
+    gsap.fromTo('[data-concierge-reveal="title"]', 
+      { y: 30, opacity: 0 },
+      {
+        y: 0,
+        opacity: 1,
+        duration: 0.8,
+        ease: 'power3.out',
+        delay: 0.1,
+        scrollTrigger: {
+          trigger: '.concierge-header',
+          start: 'top 85%'
+        }
+      }
+    );
+
+    gsap.fromTo('[data-concierge-reveal="desc"]', 
+      { y: 20, opacity: 0 },
+      {
+        y: 0,
+        opacity: 1,
+        duration: 0.8,
+        ease: 'power3.out',
+        delay: 0.2,
+        scrollTrigger: {
+          trigger: '.concierge-header',
+          start: 'top 85%'
+        }
+      }
+    );
+
+    gsap.fromTo('[data-concierge-reveal="visual"]', 
+      { y: 40, opacity: 0 },
+      {
+        y: 0,
+        opacity: 1,
+        duration: 0.85,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: '.concierge-layout-grid',
+          start: 'top 85%',
+          toggleActions: 'play none none none'
+        }
+      }
+    );
+
+    gsap.utils.toArray('[data-concierge-reveal="pillar"]').forEach((pillar, index) => {
+      gsap.fromTo(pillar, 
+        { x: 30, opacity: 0 },
+        {
+          x: 0,
+          opacity: 1,
+          duration: 0.7,
+          ease: 'power2.out',
+          delay: index * 0.15,
+          scrollTrigger: {
+            trigger: pillar,
+            start: 'top 88%',
+            toggleActions: 'play none none none'
+          }
+        }
+      );
+    });
+
+    gsap.fromTo('[data-concierge-reveal="strip"]', 
+      { y: 30, opacity: 0 },
+      {
+        y: 0,
+        opacity: 1,
+        duration: 0.75,
+        ease: 'power2.out',
+        scrollTrigger: {
+          trigger: '.concierge-cta-strip',
+          start: 'top 90%'
+        }
+      }
+    );
+  }
+});
+
+
+
+
+
+
+document.addEventListener('DOMContentLoaded', () => {
+  if (typeof gsap !== 'undefined') {
+    if (typeof ScrollTrigger !== 'undefined') {
+      gsap.registerPlugin(ScrollTrigger);
+    }
+
+    gsap.fromTo('[data-contact-final="shell"]', 
+      { y: 40, opacity: 0, scale: 0.98 },
+      {
+        y: 0,
+        opacity: 1,
+        scale: 1,
+        duration: 0.85,
+        ease: 'power3.out',
+        scrollTrigger: {
+          trigger: '.contact-final-section',
+          start: 'top 85%',
+          toggleActions: 'play none none none'
+        }
+      }
+    );
+
+    gsap.fromTo('[data-contact-final="elem"]', 
+      { y: 25, opacity: 0 },
+      {
+        y: 0,
+        opacity: 1,
+        duration: 0.7,
+        stagger: 0.12,
+        ease: 'power2.out',
+        delay: 0.15,
+        scrollTrigger: {
+          trigger: '.contact-final-section',
+          start: 'top 85%'
+        }
+      }
+    );
+  }
+});
+
+
+  </script>
+
+
+</body>
+
+</html>

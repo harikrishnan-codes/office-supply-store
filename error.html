@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 // Sector Not Found | APEX.SYS</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <link rel="stylesheet" href="root.css">
+  <link rel="stylesheet" href="error.css">
+</head>
+
+<body>
+
+  <div class="error-page">
+    <div class="hud-bg-grid"></div>
+
+    <div class="error-container">
+      <div class="hud-badge" data-error-anim="badge">
+        <i class="fa-solid fa-triangle-exclamation"></i>
+        <span>CRITICAL // ROUTE_DISCONNECTED</span>
+      </div>
+
+      <div class="glitch-wrapper">
+        <h1 class="error-code" data-error-anim="digits">
+          <span class="digit">4</span>
+          <span class="digit-portal">
+            <i class="fa-solid fa-compass-drafting"></i>
+          </span>
+          <span class="digit">4</span>
+        </h1>
+      </div>
+
+      <div class="error-content" data-error-anim="content">
+        <h2 class="error-title">Coordinate Out of Hardware Grid</h2>
+        <p class="error-desc">
+          The requested terminal node or inventory sector does not exist within the current physical inventory. The
+          route has been purged or reallocated.
+        </p>
+      </div>
+
+
+      <div class="error-actions" data-error-anim="actions">
+        <a href="index.html" class="btn btn-primary">
+          <i class="fa-solid fa-house"></i>
+          <span>Return to Grid</span>
+        </a>
+        <button class="btn btn-secondary" onclick="window.history.back()">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>Previous Sector</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="404.js"></script>
+  <script>
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const tl = gsap.timeline({defaults: {ease: 'power3.out'}});
+
+      tl.fromTo('[data-error-anim="badge"]',
+        {y: -30, opacity: 0, scale: 0.9},
+        {y: 0, opacity: 1, scale: 1, duration: 0.8}
+      );
+
+      tl.fromTo('.digit',
+        {y: 80, opacity: 0, skewY: 6},
+        {y: 0, opacity: 1, skewY: 0, duration: 1, stagger: 0.15},
+        '-=0.4'
+      );
+
+      tl.fromTo('.digit-portal',
+        {scale: 0, rotation: -120, opacity: 0},
+        {scale: 1, rotation: 0, opacity: 1, duration: 0.8, ease: 'back.out(1.7)'},
+        '-=0.7'
+      );
+
+      tl.fromTo('[data-error-anim="content"]',
+        {y: 30, opacity: 0},
+        {y: 0, opacity: 1, duration: 0.8},
+        '-=0.4'
+      );
+
+      tl.fromTo('[data-error-anim="terminal"]',
+        {y: 40, opacity: 0},
+        {y: 0, opacity: 1, duration: 0.8},
+        '-=0.5'
+      );
+
+      tl.fromTo('[data-error-anim="actions"]',
+        {y: 20, opacity: 0},
+        {y: 0, opacity: 1, duration: 0.6},
+        '-=0.4'
+      );
+
+      gsap.to('.digit-portal i', {
+        rotation: 360,
+        duration: 12,
+        repeat: -1,
+        ease: 'none'
+      });
+
+      const portal = document.querySelector('.digit-portal');
+      if (portal) {
+        portal.addEventListener('mouseenter', () => {
+          gsap.to(portal, {
+            scale: 1.15,
+            borderColor: 'var(--accent-yellow)',
+            duration: 0.3
+          });
+        });
+
+        portal.addEventListener('mouseleave', () => {
+          gsap.to(portal, {
+            scale: 1,
+            borderColor: 'var(--accent-green)',
+            duration: 0.3
+          });
+        });
+      }
+    });
+
+  </script>
+
+</body>
+
+</html>

@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Office Supply Store</title>
+
+  <!-- Google Fonts -->
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="icon" href="./assets/logo.webp">
+  <link rel="stylesheet" href="root.css">
+  <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="hardware.css">
+
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" data-nav-link>
+        <img src="./assets/logo 6.webp" alt="logo" height="50px" width="150px">
+      </a>
+
+      <nav class="nav-desktop">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active" data-nav-link>Home</a></li>
+          <li><a href="catalog.html" class="nav-link" data-nav-link>Catalogue</a></li>
+          <li><a href="ergon.html" class="nav-link" data-nav-link>Ergonomics</a></li>
+          <li><a href="hardware.html" class="nav-link" data-nav-link>Hardware Grid</a></li>
+          <li><a href="contact.html" class="nav-link" data-nav-link>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="auth.html" class="btn btn-primary header-cta" data-nav-link>
+          <span>Log In</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="bar bar-top"></span>
+          <span class="bar bar-mid"></span>
+          <span class="bar bar-bot"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="mobile-drawer-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link active" data-nav-link>Home</a></li>
+          <li><a href="catalog.html" class="mobile-nav-link" data-nav-link>Catalogue</a></li>
+          <li><a href="ergon.html" class="mobile-nav-link" data-nav-link>Ergonomics</a></li>
+          <li><a href="hardware.html" class="mobile-nav-link" data-nav-link>Hardware Grid</a></li>
+          <li><a href="contact.html" class="mobile-nav-link" data-nav-link>Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <a href="auth.html" class="btn btn-primary" style="width: 100%;" data-nav-link>
+            <span>Log IN</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+
+
+
+
+
+<section class="hw-hero-section" id="hardware-intro">
+  <div class="hw-hero-bg"></div>
+  <div class="hw-hero-gradient"></div>
+  <div class="hw-hero-grid"></div>
+
+  <div class="hw-hero-container">
+    <div class="hw-hero-content">
+      <div class="hud-badge" data-hw-anim="badge">
+        <i class="fa-solid fa-microchip"></i>
+        <span>HARDWARE INVENTORY // SCHEMATIC GRID</span>
+      </div>
+
+      <h1 class="hw-hero-title" data-hw-anim="title">
+        Engineered Hardware <br>
+        <span class="text-highlight">Matrix &amp; Schematics</span>
+      </h1>
+
+      <p class="hw-hero-desc" data-hw-anim="desc">
+        Precision CNC-milled 6061-T6 chassis, high-CRI linear optical arrays, and high-density acoustic isolation modules built for maximum operational velocity.
+      </p>
+
+      <div class="hw-hero-actions" data-hw-anim="actions">
+        <a href="error.html" class="btn btn-primary">
+          <span>Explore Schematics</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="error.html" class="btn btn-secondary">
+          <span>Download Spec Book</span>
+          <i class="fa-solid fa-file-pdf"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="tilt-section" id="hardware-modules">
+  <div class="tilt-container">
+    <div class="tilt-header">
+      <div class="hud-badge" data-tilt-reveal="badge">
+        <i class="fa-solid fa-cube"></i>
+        <span>INTERACTIVE KINEMATICS // 3D PARALLAX</span>
+      </div>
+      <h2 class="tilt-title" data-tilt-reveal="title">
+        Engineered Hardware <span class="text-highlight">Subsystems</span>
+      </h2>
+      <p class="tilt-desc" data-tilt-reveal="desc">
+        Move your cursor over any chassis node to engage multi-axis perspective depth and isolate component layering.
+      </p>
+    </div>
+
+    <div class="tilt-grid">
+      <!-- Tilt Card 1 -->
+      <div class="tilt-card-wrapper" data-tilt-card>
+        <div class="tilt-card-inner">
+          <div class="tilt-glare"></div>
+          <div class="tilt-hud-header">
+            <span class="tilt-chip">MOD // 01</span>
+            <span class="tilt-status"><i class="fa-solid fa-circle"></i> BILLET 6061</span>
+          </div>
+          <div class="tilt-media-box">
+            <img src="https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&w=600&q=80" alt="MK-IX Actuator Chassis" class="tilt-img">
+          </div>
+          <div class="tilt-card-body">
+            <h3 class="tilt-heading">Dual-Actuator Monolith Rail</h3>
+            <p class="tilt-text">Solid CNC aluminium chassis with silent dual-column linear motors engineered for zero deflection.</p>
+            <div class="tilt-specs-row">
+              <span><strong>Payload:</strong> 240 KG</span>
+              <span><strong>Noise:</strong> &lt;35 dB</span>
+            </div>
+            <a href="error.html" class="btn btn-primary tilt-btn">
+              <span>Inspect Assembly</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tilt Card 2 -->
+      <div class="tilt-card-wrapper" data-tilt-card>
+        <div class="tilt-card-inner">
+          <div class="tilt-glare"></div>
+          <div class="tilt-hud-header">
+            <span class="tilt-chip yellow">MOD // 02</span>
+            <span class="tilt-status"><i class="fa-solid fa-circle"></i> FORCE 62G</span>
+          </div>
+          <div class="tilt-media-box">
+            <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=600&q=80" alt="Tactile Peripheral Matrix" class="tilt-img">
+          </div>
+          <div class="tilt-card-body">
+            <h3 class="tilt-heading">Gasket Isolation Keybed</h3>
+            <p class="tilt-text">Multi-layered Poron leaf springs paired with a solid brass base plate to eliminate high-frequency ping.</p>
+            <div class="tilt-specs-row">
+              <span><strong>Polling:</strong> 1000 Hz</span>
+              <span><strong>Latency:</strong> 0.1ms</span>
+            </div>
+            <a href="error.html" class="btn btn-primary tilt-btn">
+              <span>Inspect Assembly</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tilt Card 3 -->
+      <div class="tilt-card-wrapper" data-tilt-card>
+        <div class="tilt-card-inner">
+          <div class="tilt-glare"></div>
+          <div class="tilt-hud-header">
+            <span class="tilt-chip purple">MOD // 03</span>
+            <span class="tilt-status"><i class="fa-solid fa-circle"></i> CRI 98+</span>
+          </div>
+          <div class="tilt-media-box">
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=600&q=80" alt="Asymmetric Optical Array" class="tilt-img">
+          </div>
+          <div class="tilt-card-body">
+            <h3 class="tilt-heading">Asymmetric Refractor HUD</h3>
+            <p class="tilt-text">45-degree angled optical chamber projecting uniform, flicker-free task lighting without screen glare.</p>
+            <div class="tilt-specs-row">
+              <span><strong>Kelvin:</strong> 2700-6500K</span>
+              <span><strong>Bus:</strong> USB-C</span>
+            </div>
+            <a href="error.html" class="btn btn-primary tilt-btn">
+              <span>Inspect Assembly</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="hw-spec-section" id="schematics-registry">
+  <div class="hw-spec-container">
+    <div class="hw-spec-header">
+      <div class="hud-badge" data-spec-reveal="badge">
+        <i class="fa-solid fa-table-cells"></i>
+        <span>SCHEMATIC TELEMETRY // SPECIFICATION REGISTRY</span>
+      </div>
+      <h2 class="hw-spec-title" data-spec-reveal="title">
+        Component <span class="text-highlight">Tolerance Matrix</span>
+      </h2>
+      <p class="hw-spec-desc" data-spec-reveal="desc">
+        Direct engineering specifications and material grades across deployable hardware assemblies.
+      </p>
+    </div>
+
+    <!-- Technical Specification Table (No Cards) -->
+    <div class="hw-spec-table-wrap" data-spec-reveal="table">
+      <table class="hw-spec-table">
+        <thead>
+          <tr>
+            <th>SUBSYSTEM / PART</th>
+            <th>MATERIAL COMPOSITION</th>
+            <th>TOLERANCE / SPECS</th>
+            <th>THERMAL DISSIPATION</th>
+            <th>STATUS</th>
+            <th>ROUTING</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>
+              <div class="table-part-cell">
+                <span class="part-code">MOD-01</span>
+                <strong>Dual-Actuator Billet Rail</strong>
+              </div>
+            </td>
+            <td>6061-T6 Aerospace Billet</td>
+            <td>±0.01mm CNC Pass</td>
+            <td>Passive Fin Flow</td>
+            <td><span class="status-tag active"><i class="fa-solid fa-circle"></i> Certified</span></td>
+            <td>
+              <a href="error.html" class="table-link-btn">
+                <span>CAD Step</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="table-part-cell">
+                <span class="part-code yellow">MOD-02</span>
+                <strong>Gasket Isolation Keybed</strong>
+              </div>
+            </td>
+            <td>FR4 + Brass Leaf Dampener</td>
+            <td>1000 Hz / 0.1ms Polling</td>
+            <td>High-Density Poron</td>
+            <td><span class="status-tag active"><i class="fa-solid fa-circle"></i> Certified</span></td>
+            <td>
+              <a href="error.html" class="table-link-btn">
+                <span>CAD Step</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="table-part-cell">
+                <span class="part-code purple">MOD-03</span>
+                <strong>Asymmetric Linear Refractor</strong>
+              </div>
+            </td>
+            <td>Anodized Matte Aluminum</td>
+            <td>45° Angle / CRI 98+</td>
+            <td>Integrated Heat Pipe</td>
+            <td><span class="status-tag active"><i class="fa-solid fa-circle"></i> Certified</span></td>
+            <td>
+              <a href="error.html" class="table-link-btn">
+                <span>CAD Step</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="table-part-cell">
+                <span class="part-code">MOD-04</span>
+                <strong>Acoustic Isolation Core</strong>
+              </div>
+            </td>
+            <td>Recycled Polymer Felt</td>
+            <td>0.95 NRC Damping</td>
+            <td>Class A Fire Rating</td>
+            <td><span class="status-tag active"><i class="fa-solid fa-circle"></i> Certified</span></td>
+            <td>
+              <a href="error.html" class="table-link-btn">
+                <span>CAD Step</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <div class="table-part-cell">
+                <span class="part-code yellow">MOD-05</span>
+                <strong>Cantilever Monitor Arm</strong>
+              </div>
+            </td>
+            <td>Forged Steel + Gas Spring</td>
+            <td>18 KG Dual Capacity</td>
+            <td>Internal Cable Chute</td>
+            <td><span class="status-tag active"><i class="fa-solid fa-circle"></i> Certified</span></td>
+            <td>
+              <a href="error.html" class="table-link-btn">
+                <span>CAD Step</span>
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+              </a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="classy-atelier-section" id="hardware-craft">
+  <div class="atelier-container">
+    
+    <!-- Section Header -->
+    <div class="atelier-header">
+      <div class="hud-badge" data-classy-reveal="badge">
+        <i class="fa-solid fa-gem"></i>
+        <span>ATELIER SPECIFICATION // CLASSY FINISH</span>
+      </div>
+      <h2 class="atelier-title" data-classy-reveal="title">
+        The Precision of Metal, <br>
+        <span class="text-highlight">The Art of Stillness</span>
+      </h2>
+      <p class="atelier-desc" data-classy-reveal="desc">
+        Engineered with bespoke architectural restraint. Clean geometric junctions, hand-finished surfaces, and acoustic isolation for the executive workspace.
+      </p>
+    </div>
+
+    <!-- Curated Editorial Layout -->
+    <div class="atelier-editorial-grid">
+      
+      <!-- Primary Feature Showcase -->
+      <div class="editorial-feature" data-classy-reveal="feature">
+        <div class="editorial-media">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Precision Monolith Milling" class="editorial-img">
+          <div class="editorial-badge-overlay">BILLET 6061-T6</div>
+        </div>
+        <div class="editorial-copy">
+          <span class="editorial-subtitle">MONOLITH ARCHITECTURE</span>
+          <h3 class="editorial-heading">Aerospace-Grade Solid Aluminium Core</h3>
+          <p class="editorial-text">
+            Milled from an uninterrupted 18 KG aluminium block over 14 hours of continuous CNC profiling. Bead-blasted to an ultra-refined 120-grit finish and sealed with Type III hard anodization.
+          </p>
+          <div class="editorial-specs-row">
+            <div class="ed-spec">
+              <span class="ed-val">±0.01mm</span>
+              <span class="ed-lbl">TOLERANCE</span>
+            </div>
+            <div class="ed-spec">
+              <span class="ed-val">120-GRIT</span>
+              <span class="ed-lbl">SURFACE TEXTURE</span>
+            </div>
+            <div class="ed-spec">
+              <span class="ed-val">25µm</span>
+              <span class="ed-lbl">HARD ANODIZATION</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secondary Pillars -->
+      <div class="editorial-side-pillars">
+        
+        <div class="pillar-item" data-classy-reveal="pillar">
+          <div class="pillar-number">01</div>
+          <div class="pillar-content">
+            <h4 class="pillar-heading">Seamless Chamfered Joints</h4>
+            <p class="pillar-text">
+              Zero visible fasteners along visible user-facing axes. Hidden internal tension locks secure chassis panels with unwavering stability.
+            </p>
+            <div class="pillar-meta">
+              <span><i class="fa-solid fa-compass-drafting"></i> 45° Micro-Chamfers</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pillar-item" data-classy-reveal="pillar">
+          <div class="pillar-number">02</div>
+          <div class="pillar-content">
+            <h4 class="pillar-heading">Isolated Poron Gasket Matrix</h4>
+            <p class="pillar-text">
+              Acoustic resonance decoupling dampens micro-vibrations across work surfaces, delivering a grounded, ultra-quiet typing sound profile.
+            </p>
+            <div class="pillar-meta">
+              <span><i class="fa-solid fa-wave-square"></i> 0.95 NRC Coefficient</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pillar-item" data-classy-reveal="pillar">
+          <div class="pillar-number">03</div>
+          <div class="pillar-content">
+            <h4 class="pillar-heading">Warm Spectrum Glare Refractor</h4>
+            <p class="pillar-text">
+              High-CRI optical chamber casting uniform, flicker-free task lighting that protects circadian rhythm during deep late-night focus sessions.
+            </p>
+            <div class="pillar-meta">
+              <span><i class="fa-solid fa-sun"></i> 98+ CRI Balanced Spectrum</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- Editorial Action Bar -->
+    <div class="atelier-footer-bar" data-classy-reveal="footer">
+      <div class="footer-bar-info">
+        <span class="bar-tag">BESPOKE HARDWARE ALLOCATION</span>
+        <span class="bar-title">Custom Dimensional Milling Available Upon CAD Ingestion</span>
+      </div>
+      <div class="footer-bar-actions">
+        <a href="error.html" class="btn btn-primary">
+          <span>Inquire Atelier Commission</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+
+<section class="hw-final-section" id="hardware-procurement">
+  <div class="hw-final-container">
+    <div class="hw-final-shell" data-hw-final="shell">
+      <div class="hw-final-grid-layer"></div>
+      <div class="hw-final-ambient-glow"></div>
+
+      <div class="hw-final-wrapper">
+        <div class="hw-final-text-block">
+          <div class="hud-badge" data-hw-final="elem">
+            <i class="fa-solid fa-microchip"></i>
+            <span>HARDWARE FABRICATION // FINAL MATRIX</span>
+          </div>
+
+          <h2 class="hw-final-title" data-hw-final="elem">
+            Commission Your Custom <br>
+            <span class="text-highlight">Hardware Assembly</span>
+          </h2>
+
+          <p class="hw-final-desc" data-hw-final="elem">
+            Direct ingestion of CAD schematics, dimensional aluminum billet cuts, and complete workspace component integration with certified engineering tolerances.
+          </p>
+
+          <div class="hw-final-badges-strip" data-hw-final="elem">
+            <div class="hw-badge-item">
+              <i class="fa-solid fa-certificate"></i>
+              <span>ISO 9001 Certified CNC</span>
+            </div>
+            <div class="hw-badge-item">
+              <i class="fa-solid fa-truck-ramp-box"></i>
+              <span>Global Precision Freight</span>
+            </div>
+            <div class="hw-badge-item">
+              <i class="fa-solid fa-code-branch"></i>
+              <span>Direct STEP/CAD Export</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hw-final-actions" data-hw-final="elem">
+          <a href="error.html" class="btn btn-primary hw-final-btn">
+            <span>Upload CAD Blueprint</span>
+            <i class="fa-solid fa-arrow-up-from-bracket"></i>
+          </a>
+          <a href="error.html" class="btn btn-secondary hw-final-btn">
+            <span>Engineering Consultation</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+  <!-- Font Awesome CDN in <head> -->
+
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-main">
+        <div class="footer-col brand-col">
+          <a href="index.html" class="brand-logo" data-nav-link>
+            <img src="./assets/logo 6.webp" alt="logo" height="50px" width="150px">
+          </a>
+          <p class="footer-bio">
+            Next-generation workspace hardware and ergonomic architectural artifacts tailored for high-output
+            engineering environments.
+          </p>
+          <div class="footer-socials">
+            <a href="error.html" class="social-link" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+            <a href="error.html" class="social-link" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="error.html" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="error.html" class="social-link" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h6 class="footer-heading">Navigation</h6>
+          <ul class="footer-nav">
+            <li><a href="index.html" class="footer-link active" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Home</a></li>
+            <li><a href="catalog.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Catalogue</a></li>
+            <li><a href="ergon.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Ergonomics</a></li>
+            <li><a href="hardware.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Hardware
+                Grid</a></li>
+            <li><a href="contact.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Contact</a></li>
+            <li><a href="auth.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Log In</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h6 class="footer-heading">Solutions</h6>
+          <ul class="footer-nav">
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Monolith Desks</a>
+            </li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Kinetic Tactile
+                Cores</a></li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Acoustic Panels</a>
+            </li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Spatial Optical
+                HUD</a></li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Custom Machining</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col newsletter-col">
+          <h6 class="footer-heading">System Feed</h6>
+          <p class="footer-newsletter-text">Subscribe for raw technical teardowns, firmware notes, and hardware drops.
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <div class="input-wrapper">
+              <i class="fa-regular fa-envelope input-icon"></i>
+              <input type="email" id="newsletter-email" placeholder="terminal@domain.io" required>
+            </div>
+            <button type="submit" class="btn btn-primary newsletter-btn">
+              <span>Sync</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <i class="fa-regular fa-copyright"></i> 2026 APEX.SYS Architecture Inc. All hardware specifications reserved.
+        </div>
+        <div class="footer-bottom-links">
+          <a href="error.html">Privacy Protocol</a>
+          <a href="error.html">Terms of Hardware</a>
+          <a href="error.html">Security Matrix</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="./script.js"></script>
+    <script src="hardware.js"></script>
+
+
+</body>
+
+</html>

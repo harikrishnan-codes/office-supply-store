@@ -1,0 +1,975 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Office Supply Store</title>
+
+  <!-- Google Fonts -->
+  <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="icon" href="./assets/logo.webp">
+  <link rel="stylesheet" href="root.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo" data-nav-link>
+        <img src="./assets/logo 6.webp" alt="logo" height="50px" width="150px">
+      </a>
+
+      <nav class="nav-desktop">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active" data-nav-link>Home</a></li>
+          <li><a href="catalog.html" class="nav-link" data-nav-link>Catalogue</a></li>
+          <li><a href="ergon.html" class="nav-link" data-nav-link>Ergonomics</a></li>
+          <li><a href="hardware.html" class="nav-link" data-nav-link>Hardware Grid</a></li>
+          <li><a href="contact.html" class="nav-link" data-nav-link>Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="auth.html" class="btn btn-primary header-cta" data-nav-link>
+          <span>Log In</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+
+        <button class="hamburger-btn" id="hamburger-btn" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="bar bar-top"></span>
+          <span class="bar bar-mid"></span>
+          <span class="bar bar-bot"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer">
+      <div class="mobile-drawer-inner">
+        <ul class="mobile-nav-list">
+          <li><a href="index.html" class="mobile-nav-link active" data-nav-link>Home</a></li>
+          <li><a href="catalog.html" class="mobile-nav-link" data-nav-link>Catalogue</a></li>
+          <li><a href="ergon.html" class="mobile-nav-link" data-nav-link>Ergonomics</a></li>
+          <li><a href="hardware.html" class="mobile-nav-link" data-nav-link>Hardware Grid</a></li>
+          <li><a href="contact.html" class="mobile-nav-link" data-nav-link>Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <a href="auth.html" class="btn btn-primary" style="width: 100%;" data-nav-link>
+            <span>Log IN</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+
+
+
+
+  <section class="hero-section" id="home">
+    <div class="hero-bg-carousel">
+      <div class="carousel-slide active" style="background-image: url('./assets/hero\ 1.webp');"></div>
+      <div class="carousel-slide" style="background-image: url('./assets/hero\ 2.webp');"></div>
+      <div class="carousel-slide" style="background-image: url('./assets/hero\ 3.webp');"></div>
+      <div class="hero-gradient-overlay"></div>
+      <div class="hero-grid-overlay"></div>
+    </div>
+
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-layer-group"></i>
+          <span>WORKSPACE ARCHITECTURE // 2026</span>
+        </div>
+
+        <h1 class="hero-headline">
+          We Engineer <br>
+          <span class="typing-text-wrapper">
+            <span id="hero-typing"></span><span class="typing-cursor">|</span>
+          </span>
+        </h1>
+
+        <div class="hero-action-row">
+          <a href="error.html" class="circular-badge-btn" data-nav-link>
+            <svg class="circular-text" viewBox="0 0 100 100" width="110" height="110">
+              <defs>
+                <path id="circlePath" d="M 50, 50 m -37, 0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" />
+              </defs>
+              <text>
+                <textPath xlink:href="#circlePath">
+                  • EXPLORE SYSTEM • DEPLOY HARDWARE
+                </textPath>
+              </text>
+            </svg>
+            <div class="circular-icon">
+              <i class="fa-solid fa-arrow-right"></i>
+            </div>
+          </a>
+
+          <div class="hero-description-block">
+            <p class="hero-description-text">
+              Propelling engineering and creative enterprises forward through custom-machined ergonomic workstations,
+              acoustic ecosystems, and ultra-tactile peripherals.
+            </p>
+            <div class="hero-button-group">
+              <a href="error.html" class="btn btn-primary" data-nav-link>
+                <span>Explore Catalogue</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="error.html" class="btn btn-secondary" data-nav-link>
+                <span>Request Blueprint</span>
+                <i class="fa-solid fa-compass-drafting"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-slider-controls">
+      <button class="slider-btn prev-btn" id="hero-prev" aria-label="Previous Slide">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <div class="slider-indicators">
+        <span class="indicator-dot active" data-slide-index="0"></span>
+        <span class="indicator-dot" data-slide-index="1"></span>
+        <span class="indicator-dot" data-slide-index="2"></span>
+      </div>
+      <button class="slider-btn next-btn" id="hero-next" aria-label="Next Slide">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+    </div>
+  </section>
+
+
+
+
+
+  <section class="brands-section">
+    <div class="brands-container">
+      <div class="brands-header">
+        <span class="brands-tag">HARDWARE INTEGRATIONS</span>
+        <p class="brands-subtext">TRUSTED BY GLOBAL WORKSPACE ARCHITECTS & ENTERPRISES</p>
+      </div>
+    </div>
+
+    <div class="marquee-wrapper">
+      <div class="marquee-track" id="marquee-track">
+        <div class="marquee-item">
+          <i class="fa-solid fa-microchip"></i>
+          <span>SYNTAX.LABS</span>
+        </div>
+        <div class="marquee-item">
+          <i class="fa-solid fa-cube"></i>
+          <span>KINETIC.CO</span>
+        </div>
+        <div class="marquee-item">
+          <i class="fa-solid fa-terminal"></i>
+          <span>NEXUS WORKBENCH</span>
+        </div>
+        <div class="marquee-item">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>QUANTUM CORE</span>
+        </div>
+        <div class="marquee-item">
+          <i class="fa-solid fa-server"></i>
+          <span>MONOLITHIC IO</span>
+        </div>
+        <div class="marquee-item">
+          <i class="fa-solid fa-satellite-dish"></i>
+          <span>ORBIT DESKS</span>
+        </div>
+
+        <div class="marquee-item">
+          <i class="fa-solid fa-microchip"></i>
+          <span>SYNTAX.LABS</span>
+        </div>
+        <div class="marquee-item">
+          <i class="fa-solid fa-cube"></i>
+          <span>KINETIC.CO</span>
+        </div>
+        <div class="marquee-item">
+          <i class="fa-solid fa-terminal"></i>
+          <span>NEXUS WORKBENCH</span>
+        </div>
+        <div class="marquee-item">
+          <i class="fa-solid fa-shield-halved"></i>
+          <span>QUANTUM CORE</span>
+        </div>
+        <div class="marquee-item">
+          <i class="fa-solid fa-server"></i>
+          <span>MONOLITHIC IO</span>
+        </div>
+        <div class="marquee-item">
+          <i class="fa-solid fa-satellite-dish"></i>
+          <span>ORBIT DESKS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+  <section class="about-section" id="overview">
+    <div class="about-container">
+      <div class="about-card">
+        <div class="about-grid">
+
+          <!-- Left Content -->
+          <div class="about-content">
+            <div class="hud-badge" data-about-anim="element">
+              <i class="fa-solid fa-crosshairs"></i>
+              <span>SYSTEM OVERVIEW // WHO WE ARE</span>
+            </div>
+
+            <h2 class="about-title" data-about-anim="element">
+              The Optimal Framework for a <span class="text-highlight">High-Output</span> Environment.
+            </h2>
+
+            <p class="about-desc" data-about-anim="element">
+              At APEX.SYS, our directive is to provide the most uncompromising architectural hardware platform,
+              connecting engineers and creators with tactile, precision-milled workspaces that eliminate friction and
+              elevate cognitive focus.
+            </p>
+
+            <hr class="about-divider" data-about-anim="element">
+
+            <ul class="about-list">
+              <li class="about-list-item" data-about-anim="list">
+                <div class="list-icon-wrapper">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+                <span>Real-time telemetry and diagnostic updates on hardware deployments.</span>
+              </li>
+              <li class="about-list-item" data-about-anim="list">
+                <div class="list-icon-wrapper">
+                  <i class="fa-solid fa-check"></i>
+                </div>
+                <span>Engineered tolerances treated with aerospace-grade precision standards.</span>
+              </li>
+            </ul>
+
+            <div class="about-action" data-about-anim="element">
+              <a href="error.html" class="btn btn-primary" data-nav-link>
+                <span>Initialize Protocol</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Visual -->
+          <div class="about-visual" data-about-anim="image">
+            <div class="visual-hud-corners">
+              <span></span><span></span><span></span><span></span>
+            </div>
+            <div class="image-wrapper">
+              <!-- Using an industrial/workspace placeholder to match the APEX.SYS theme -->
+              <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80"
+                alt="Workspace Engineering" class="about-image">
+              <div class="image-overlay-grid"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+ <section class="features-section" id="hardware">
+  <div class="features-container">
+    <div class="features-header">
+      <div class="features-badge" data-reveal="badge">
+        <i class="fa-solid fa-microchip"></i>
+        <span>CORE ARCHITECTURE // MATRIX</span>
+      </div>
+      <h2 class="features-title" data-reveal="title">
+        Engineered for <span class="accent-glow">Peak Tactical Focus</span>
+      </h2>
+      <p class="features-subtitle" data-reveal="subtitle">
+        Every workspace artifact combines aerospace machining with laser-traced precision borders and kinetic dampening.
+      </p>
+    </div>
+
+    <div class="features-grid">
+      <!-- Card 1 (Large) -->
+      <div class="feature-card large-card glass-glow" data-feature-card>
+        <svg class="card-border-svg" xmlns="http://www.w3.org/2000/svg">
+          <rect class="border-path" x="1.5" y="1.5" width="calc(100% - 3px)" height="calc(100% - 3px)" rx="16" ry="16" />
+        </svg>
+        <div class="card-top-hud">
+          <span class="hud-chip">MK-IX CHASSIS</span>
+          <span class="hud-mono-id">REF // 0984-X</span>
+        </div>
+        <div class="card-body">
+          <div class="card-icon-bubble">
+            <i class="fa-solid fa-layer-group"></i>
+          </div>
+          <h3 class="card-heading">Cantilever Monolith Desks</h3>
+          <p class="card-text">
+            Solid billet 6061 aluminium internal frame equipped with silent dual-stage linear actuators. Zero resonance under heavy mechanical keying.
+          </p>
+        </div>
+        <div class="card-bottom-specs">
+          <div class="spec-node">
+            <span class="spec-val">240<span>KG</span></span>
+            <span class="spec-lbl">PAYLOAD CAPACITY</span>
+          </div>
+          <div class="spec-node">
+            <span class="spec-val">&lt;35<span>DB</span></span>
+            <span class="spec-lbl">ACOUSTIC OUTPUT</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 (Compact) -->
+      <div class="feature-card compact-card" data-feature-card>
+        <svg class="card-border-svg" xmlns="http://www.w3.org/2000/svg">
+          <rect class="border-path" x="1.5" y="1.5" width="calc(100% - 3px)" height="calc(100% - 3px)" rx="16" ry="16" />
+        </svg>
+        <div class="card-top-hud">
+          <span class="hud-chip yellow">OPTICAL CORE</span>
+          <span class="hud-mono-id">CRI 98+</span>
+        </div>
+        <div class="card-body">
+          <div class="card-icon-bubble">
+            <i class="fa-solid fa-lightbulb"></i>
+          </div>
+          <h3 class="card-heading">Spatial HUD Illumination</h3>
+          <p class="card-text">
+            Asymmetric linear light beam designed to eliminate panel glare and sustain circadian synchronization during extended runtime.
+          </p>
+        </div>
+        <div class="card-status-bar">
+          <div class="status-indicator"></div>
+          <span>SPECTRAL PURITY VERIFIED</span>
+        </div>
+      </div>
+
+      <!-- Card 3 (Compact) -->
+      <div class="feature-card compact-card" data-feature-card>
+        <svg class="card-border-svg" xmlns="http://www.w3.org/2000/svg">
+          <rect class="border-path" x="1.5" y="1.5" width="calc(100% - 3px)" height="calc(100% - 3px)" rx="16" ry="16" />
+        </svg>
+        <div class="card-top-hud">
+          <span class="hud-chip purple">ACOUSTICS</span>
+          <span class="hud-mono-id">NRC 0.92</span>
+        </div>
+        <div class="card-body">
+          <div class="card-icon-bubble">
+            <i class="fa-solid fa-wave-square"></i>
+          </div>
+          <h3 class="card-heading">Resonance Dampening</h3>
+          <p class="card-text">
+            Architectural geometric acoustic felt panels crafted to absorb high and mid-band studio chatter without compromising room aesthetic.
+          </p>
+        </div>
+        <div class="card-status-bar">
+          <div class="status-indicator"></div>
+          <span>FIRE-RETARDANT CLASS A</span>
+        </div>
+      </div>
+
+      <!-- Card 4 (Large) -->
+      <div class="feature-card large-card glass-glow" data-feature-card>
+        <svg class="card-border-svg" xmlns="http://www.w3.org/2000/svg">
+          <rect class="border-path" x="1.5" y="1.5" width="calc(100% - 3px)" height="calc(100% - 3px)" rx="16" ry="16" />
+        </svg>
+        <div class="card-top-hud">
+          <span class="hud-chip">TACTILE PERIPHERALS</span>
+          <span class="hud-mono-id">FORCE 62G</span>
+        </div>
+        <div class="card-body">
+          <div class="card-icon-bubble">
+            <i class="fa-solid fa-keyboard"></i>
+          </div>
+          <h3 class="card-heading">Gasket-Mounted Precision Keyboards</h3>
+          <p class="card-text">
+            Multi-layered Poron isolation gaskets with custom factory-lubed linear switches and CNC brass weight bars for optimal acoustic feedback.
+          </p>
+        </div>
+        <div class="card-bottom-specs">
+          <div class="spec-node">
+            <span class="spec-val">1000<span>HZ</span></span>
+            <span class="spec-lbl">POLLING RATE</span>
+          </div>
+          <div class="spec-node">
+            <span class="spec-val">0.1<span>MS</span></span>
+            <span class="spec-lbl">DEBOUNCE LATENCY</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+  <section class="catalogue-section" id="catalogue">
+  <div class="catalogue-container">
+    <div class="catalogue-header">
+      <div class="hud-badge" data-reveal="badge">
+        <i class="fa-solid fa-layer-group"></i>
+        <span>HARDWARE SPECIFICATIONS // FLIP TO INSPECT</span>
+      </div>
+      <h2 class="catalogue-title" data-reveal="title">
+        Engineered <span class="text-highlight">Hardware Blueprints</span>
+      </h2>
+      <p class="catalogue-desc" data-reveal="desc">
+        Hover or tap each card to flip and inspect full schematic tolerances, raw metallurgy, and firmware specs.
+      </p>
+    </div>
+
+    <div class="flip-grid">
+      <!-- Card 1 -->
+      <div class="flip-card-wrapper" data-flip-card>
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <div class="flip-hud-top">
+              <span class="hud-tag">MK-IX DESK</span>
+              <span class="hud-stat">SYS.READY</span>
+            </div>
+            <div class="flip-visual-box">
+              <i class="fa-solid fa-cubes-stacked visual-icon"></i>
+            </div>
+            <div class="flip-front-content">
+              <h3 class="card-title">Cantilever Monolith</h3>
+              <p class="card-sub">Motorized Dual-Actuator Rail Unit</p>
+              <div class="flip-action-prompt">
+                <span>INSPECT BLUEPRINT</span>
+                <i class="fa-solid fa-rotate"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card-back">
+            <div class="flip-hud-top">
+              <span class="hud-tag-back">SCHEMATIC 01</span>
+              <span class="hud-stat-back">TOLERANCE: ±0.02MM</span>
+            </div>
+            <div class="spec-matrix">
+              <div class="spec-row">
+                <span>Chassis Alloy</span>
+                <span>6061-T6 Billet</span>
+              </div>
+              <div class="spec-row">
+                <span>Actuator Speed</span>
+                <span>48 mm/s Silent</span>
+              </div>
+              <div class="spec-row">
+                <span>Weight Payload</span>
+                <span>240 KG Max</span>
+              </div>
+              <div class="spec-row">
+                <span>Controller</span>
+                <span>Quad Memory HUD</span>
+              </div>
+            </div>
+            <a href="error.html" class="btn btn-primary btn-back">
+              <span>Deploy Unit</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="flip-card-wrapper" data-flip-card>
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <div class="flip-hud-top">
+              <span class="hud-tag">TACTILE-65</span>
+              <span class="hud-stat">CRI 99.2%</span>
+            </div>
+            <div class="flip-visual-box">
+              <i class="fa-solid fa-keyboard visual-icon"></i>
+            </div>
+            <div class="flip-front-content">
+              <h3 class="card-title">Gasket Peripheral Core</h3>
+              <p class="card-sub">Machined Brass & Acoustic Poron</p>
+              <div class="flip-action-prompt">
+                <span>INSPECT BLUEPRINT</span>
+                <i class="fa-solid fa-rotate"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card-back">
+            <div class="flip-hud-top">
+              <span class="hud-tag-back">SCHEMATIC 02</span>
+              <span class="hud-stat-back">FORCE: 62G</span>
+            </div>
+            <div class="spec-matrix">
+              <div class="spec-row">
+                <span>Mount Plate</span>
+                <span>FR4 Acoustic Grid</span>
+              </div>
+              <div class="spec-row">
+                <span>Polling Rate</span>
+                <span>1000 Hz / 0.1ms</span>
+              </div>
+              <div class="spec-row">
+                <span>Switch Matrix</span>
+                <span>Factory Pre-Lubed</span>
+              </div>
+              <div class="spec-row">
+                <span>Connectivity</span>
+                <span>Tri-Mode Low Latency</span>
+              </div>
+            </div>
+            <a href="error.html" class="btn btn-primary btn-back">
+              <span>Deploy Unit</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="flip-card-wrapper" data-flip-card>
+        <div class="flip-card-inner">
+          <div class="flip-card-front">
+            <div class="flip-hud-top">
+              <span class="hud-tag">OPTIC-HUD</span>
+              <span class="hud-stat">ZERO GLARE</span>
+            </div>
+            <div class="flip-visual-box">
+              <i class="fa-solid fa-lightbulb visual-icon"></i>
+            </div>
+            <div class="flip-front-content">
+              <h3 class="card-title">Asymmetric Beam Array</h3>
+              <p class="card-sub">Circadian Spectrum Optical Node</p>
+              <div class="flip-action-prompt">
+                <span>INSPECT BLUEPRINT</span>
+                <i class="fa-solid fa-rotate"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="flip-card-back">
+            <div class="flip-hud-top">
+              <span class="hud-tag-back">SCHEMATIC 03</span>
+              <span class="hud-stat-back">NRC: 0.95</span>
+            </div>
+            <div class="spec-matrix">
+              <div class="spec-row">
+                <span>Spectral Purity</span>
+                <span>CRI 98+ Ra Index</span>
+              </div>
+              <div class="spec-row">
+                <span>Light Beam</span>
+                <span>45° Asymmetric Linear</span>
+              </div>
+              <div class="spec-row">
+                <span>Dimming Range</span>
+                <span>1% - 100% Stepless</span>
+              </div>
+              <div class="spec-row">
+                <span>Housing</span>
+                <span>Anodized Black Metal</span>
+              </div>
+            </div>
+            <a href="error.html" class="btn btn-primary btn-back">
+              <span>Deploy Unit</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="cinematic-testimonials-section" id="testimonials">
+  <div class="hud-ambient-glow"></div>
+
+  <div class="cine-container">
+    <div class="cine-header">
+      <div class="hud-badge" data-cine-reveal="badge">
+        <i class="fa-solid fa-satellite-dish"></i>
+        <span>TELEMETRY STREAMS // FIELD LOGS</span>
+      </div>
+      <h2 class="cine-section-title" data-cine-reveal="title">
+        Architectural <span class="text-highlight">Debriefs</span>
+      </h2>
+    </div>
+
+    <div class="cine-viewport">
+      <!-- Slide 1 -->
+      <div class="cine-slide active" data-slide="0">
+        <div class="cine-quote-mark">
+          <i class="fa-solid fa-quote-left"></i>
+        </div>
+        <blockquote class="cine-quote-body">
+          The MK-IX Cantilever desk re-anchored our workstation topology. Zero vibrational feedback even during intense mechanical keying sessions, and the linear light beam completely eliminates optical glare.
+        </blockquote>
+        <div class="cine-author-matrix">
+          <div class="cine-avatar-wrap">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=300&q=80" alt="Elena Vance" class="cine-avatar-img">
+            <div class="cine-hud-corner tl"></div>
+            <div class="cine-hud-corner br"></div>
+          </div>
+          <div class="cine-meta-info">
+            <h3 class="cine-name">Elena Vance</h3>
+            <span class="cine-title">Principal Systems Architect — Monolith Labs</span>
+            <div class="cine-status-pill">
+              <span class="pulse-dot"></span>
+              <span>DEPLOYMENT VERIFIED // MK-IX DESK</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="cine-slide" data-slide="1">
+        <div class="cine-quote-mark">
+          <i class="fa-solid fa-quote-left"></i>
+        </div>
+        <blockquote class="cine-quote-body">
+          Acoustics in our open lab were degrading developer focus before deploying the APEX dampening array. The noise floor dropped instantly by over 18dB, drastically cutting auditory fatigue.
+        </blockquote>
+        <div class="cine-author-matrix">
+          <div class="cine-avatar-wrap">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=300&q=80" alt="Marcus Sterling" class="cine-avatar-img">
+            <div class="cine-hud-corner tl"></div>
+            <div class="cine-hud-corner br"></div>
+          </div>
+          <div class="cine-meta-info">
+            <h3 class="cine-name">Marcus Sterling</h3>
+            <span class="cine-title">Director of Infrastructure — Quantum Grid</span>
+            <div class="cine-status-pill">
+              <span class="pulse-dot"></span>
+              <span>DEPLOYMENT VERIFIED // ACOUSTIC CORE</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="cine-slide" data-slide="2">
+        <div class="cine-quote-mark">
+          <i class="fa-solid fa-quote-left"></i>
+        </div>
+        <blockquote class="cine-quote-body">
+          Tactile peripheral feedback is crisp, isolated, and structurally dense. APEX strikes that elusive balance between aggressive industrial minimalism and aerospace mechanical tolerances.
+        </blockquote>
+        <div class="cine-author-matrix">
+          <div class="cine-avatar-wrap">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=300&q=80" alt="Sophia Lin" class="cine-avatar-img">
+            <div class="cine-hud-corner tl"></div>
+            <div class="cine-hud-corner br"></div>
+          </div>
+          <div class="cine-meta-info">
+            <h3 class="cine-name">Sophia Lin</h3>
+            <span class="cine-title">Creative Technology Lead — Synthetic Studio</span>
+            <div class="cine-status-pill">
+              <span class="pulse-dot"></span>
+              <span>DEPLOYMENT VERIFIED // TACTILE-65</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cine-controls-strip">
+      <div class="cine-progress-track">
+        <div class="cine-progress-bar" id="cine-progress"></div>
+      </div>
+      <div class="cine-nav-group">
+        <div class="cine-indicators">
+          <button class="cine-dot active" data-index="0" aria-label="Slide 1"></button>
+          <button class="cine-dot" data-index="1" aria-label="Slide 2"></button>
+          <button class="cine-dot" data-index="2" aria-label="Slide 3"></button>
+        </div>
+        <div class="cine-arrows">
+          <button class="slider-btn" id="cine-prev" aria-label="Previous Entry"><i class="fa-solid fa-chevron-left"></i></button>
+          <button class="slider-btn" id="cine-next" aria-label="Next Entry"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="faq-section" id="faq">
+  <div class="faq-container">
+    <div class="faq-header">
+      <div class="hud-badge" data-faq-reveal="badge">
+        <i class="fa-solid fa-terminal"></i>
+        <span>KNOWLEDGE BASE // SYSTEM QUERIES</span>
+      </div>
+      <h2 class="faq-title" data-faq-reveal="title">
+        Frequently Answered <span class="text-highlight">Protocols</span>
+      </h2>
+      <p class="faq-desc" data-faq-reveal="desc">
+        Direct technical specifications on logistics, structural tolerances, warranty coverage, and hardware integration.
+      </p>
+    </div>
+
+    <div class="faq-grid">
+      <!-- Column 1 -->
+      <div class="faq-column">
+        <div class="faq-item" data-faq-item>
+          <button class="faq-trigger" aria-expanded="false">
+            <span class="faq-q-text">What grade alloys are used in the chassis?</span>
+            <div class="faq-icon-box">
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </button>
+          <div class="faq-answer-panel">
+            <p class="faq-a-text">
+              All desk frames and peripheral weight-bars are CNC-machined from solid billet 6061-T6 aerospace-grade aluminium with an ultra-fine bead-blasted and hard-anodized finish to resist surface oxidation.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-faq-item>
+          <button class="faq-trigger" aria-expanded="false">
+            <span class="faq-q-text">Are linear motors silent during elevation adjustments?</span>
+            <div class="faq-icon-box">
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </button>
+          <div class="faq-answer-panel">
+            <p class="faq-a-text">
+              Yes. The dual-stage motorized actuators are engineered with internal acoustic dampeners, operating below 35dB under maximum payload conditions (up to 240 KG).
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-faq-item>
+          <button class="faq-trigger" aria-expanded="false">
+            <span class="faq-q-text">Can the optical light bar connect to smart desks?</span>
+            <div class="faq-icon-box">
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </button>
+          <div class="faq-answer-panel">
+            <p class="faq-a-text">
+              The Spatial Optical HUD integrates via USB-C bus or Bluetooth LE, enabling automated circadian sync and remote brightness control directly through our desktop utility app.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 2 -->
+      <div class="faq-column">
+        <div class="faq-item" data-faq-item>
+          <button class="faq-trigger" aria-expanded="false">
+            <span class="faq-q-text">What is the global dispatch and delivery timeframe?</span>
+            <div class="faq-icon-box">
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </button>
+          <div class="faq-answer-panel">
+            <p class="faq-a-text">
+              In-stock hardware units ship within 48 to 72 hours via insured freight. Bespoke anodized finishes and tailored desk sizing require a 2-3 week precision milling cycle.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-faq-item>
+          <button class="faq-trigger" aria-expanded="false">
+            <span class="faq-q-text">What enterprise warranty coverage is provided?</span>
+            <div class="faq-icon-box">
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </button>
+          <div class="faq-answer-panel">
+            <p class="faq-a-text">
+              All structural frames carry a 10-year integrity guarantee. Electric actuators, control boxes, and peripheral PCB components include a 5-year replacement warranty.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item" data-faq-item>
+          <button class="faq-trigger" aria-expanded="false">
+            <span class="faq-q-text">Are acoustic panels class-A fire certified?</span>
+            <div class="faq-icon-box">
+              <i class="fa-solid fa-plus"></i>
+            </div>
+          </button>
+          <div class="faq-answer-panel">
+            <p class="faq-a-text">
+              Yes, our high-density polymer acoustic arrays are ASTM E84 Class A fire-rated and deliver an independently tested NRC (Noise Reduction Coefficient) of 0.92 to 0.95.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+<section class="cta-section" id="procure">
+  <div class="cta-container">
+    <div class="cta-card" data-cta-anim="card">
+      <div class="cta-bg-image"></div>
+      <div class="cta-overlay-grid"></div>
+      <div class="cta-glow-emitter"></div>
+
+      <div class="cta-content">
+        <div class="cta-text-side">
+          <div class="hud-badge cta-badge" data-cta-anim="elem">
+            <i class="fa-solid fa-bolt"></i>
+            <span>DEPLOYMENT // READY TO SHIP</span>
+          </div>
+          <h2 class="cta-heading" data-cta-anim="elem">
+            Ready to upgrade your <span class="text-highlight">workspace topology?</span>
+          </h2>
+          <p class="cta-subtext" data-cta-anim="elem">
+            Join 2,400+ engineering teams and design studios deploying APEX.SYS high-output hardware matrices globally.
+          </p>
+        </div>
+
+        <div class="cta-actions-side" data-cta-anim="elem">
+          <a href="error.html" class="btn btn-primary cta-btn-main">
+            <span>Request Blueprint</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <a href="error.html" class="btn btn-secondary cta-btn-sub">
+            <span>Explore Matrix</span>
+            <i class="fa-solid fa-compass-drafting"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+  <!-- Font Awesome CDN in <head> -->
+
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-main">
+        <div class="footer-col brand-col">
+          <a href="index.html" class="brand-logo" data-nav-link>
+            <img src="./assets/logo 6.webp" alt="logo" height="50px" width="150px">
+          </a>
+          <p class="footer-bio">
+            Next-generation workspace hardware and ergonomic architectural artifacts tailored for high-output
+            engineering environments.
+          </p>
+          <div class="footer-socials">
+            <a href="error.html" class="social-link" aria-label="Github"><i class="fa-brands fa-github"></i></a>
+            <a href="error.html" class="social-link" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="error.html" class="social-link" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+            <a href="error.html" class="social-link" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h6 class="footer-heading">Navigation</h6>
+          <ul class="footer-nav">
+            <li><a href="index.html" class="footer-link active" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Home</a></li>
+            <li><a href="catalog.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Catalogue</a></li>
+            <li><a href="ergon.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Ergonomics</a></li>
+            <li><a href="hardware.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Hardware
+                Grid</a></li>
+            <li><a href="contact.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Contact</a></li>
+            <li><a href="auth.html" class="footer-link" data-nav-link><i class="fa-solid fa-chevron-right"></i>
+                Log In</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h6 class="footer-heading">Solutions</h6>
+          <ul class="footer-nav">
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Monolith Desks</a>
+            </li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Kinetic Tactile
+                Cores</a></li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Acoustic Panels</a>
+            </li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Spatial Optical
+                HUD</a></li>
+            <li><a href="error.html" class="footer-link"><i class="fa-solid fa-chevron-right"></i> Custom Machining</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-col newsletter-col">
+          <h6 class="footer-heading">System Feed</h6>
+          <p class="footer-newsletter-text">Subscribe for raw technical teardowns, firmware notes, and hardware drops.
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <div class="input-wrapper">
+              <i class="fa-regular fa-envelope input-icon"></i>
+              <input type="email" id="newsletter-email" placeholder="terminal@domain.io" required>
+            </div>
+            <button type="submit" class="btn btn-primary newsletter-btn">
+              <span>Sync</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <i class="fa-regular fa-copyright"></i> 2026 APEX.SYS Architecture Inc. All hardware specifications reserved.
+        </div>
+        <div class="footer-bottom-links">
+          <a href="error.html">Privacy Protocol</a>
+          <a href="error.html">Terms of Hardware</a>
+          <a href="error.html">Security Matrix</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="./script.js"></script>
+
+</body>
+
+</html>

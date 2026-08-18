@@ -1,0 +1,215 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Space+Grotesk:wght@400;500;700&display=swap');
+
+:root {
+  --bg-main: #07150e;
+  --bg-primary: #07150e;
+  --bg-surface: #0e2017;
+  --bg-surface-elevated: #162c21;
+  --bg-header: #1c1c1c;
+
+  --accent-green: #78c245;
+  --accent-primary: #78c245;
+  --accent-green-glow: rgba(120, 194, 69, 0.15);
+  --accent-yellow: #f2ba16;
+  --accent-purple: #a824d6;
+
+  --text-primary: #ffffff;
+  --text-main: #ffffff;
+  --text-secondary: #9daea4;
+  --text-muted: #617369;
+
+  --border-subtle: #183325;
+  --border-accent: rgba(120, 194, 69, 0.3);
+
+  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Space Grotesk', sans-serif;
+  --font-accent: 'Playfair Display', serif;
+
+  --fs-h1: 2.5rem;
+  --fs-h2: 2rem;
+  --fs-h3: 1.5rem;
+  --fs-h4: 1.25rem;
+  --fs-h5: 1.125rem;
+  --fs-h6: 1rem;
+
+  --fs-p: 1rem;
+  --fs-p-sm: 0.875rem;
+
+  --lh-heading: 1.2;
+  --lh-body: 1.6;
+
+  --transition-fast: all 0.25s cubic-bezier(0.2, 0, 0, 1);
+  --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+
+  --btn-radius: 6px;
+  --neo-shadow: 4px 4px 0px #030805;
+  --neo-shadow-hover: 6px 6px 0px #030805;
+  --neo-shadow-active: 2px 2px 0px #030805;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  line-height: var(--lh-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: var(--transition-fast);
+}
+
+ul {
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--text-main);
+  line-height: var(--lh-heading);
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+h1 {
+  font-size: var(--fs-h1);
+  letter-spacing: -0.02em;
+}
+
+h2 {
+  font-size: var(--fs-h2);
+  border-left: 4px solid var(--accent-primary);
+  padding-left: 15px;
+}
+
+h3 {
+  font-size: var(--fs-h3);
+}
+
+p {
+  font-size: var(--fs-p);
+  line-height: var(--lh-body);
+  color: var(--text-muted);
+  margin-bottom: 1.25rem;
+  max-width: 100%;
+}
+
+.accent-text,
+.tagline {
+  font-family: var(--font-accent);
+}
+
+.gsap-reveal {
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  font-family: var(--font-heading);
+  font-size: var(--fs-p-sm);
+  font-weight: 600;
+  line-height: 1;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.85rem 1.6rem;
+  border-radius: var(--btn-radius);
+  border: 1px solid transparent;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  outline: none;
+  user-select: none;
+  transition: var(--transition-fast);
+}
+
+.btn svg {
+  width: 1.125rem;
+  height: 1.125rem;
+  stroke-width: 2;
+  flex-shrink: 0;
+  transition: transform 0.25s ease, stroke 0.25s ease;
+}
+
+.btn-primary {
+  background-color: var(--accent-green);
+  color: var(--bg-main);
+  border-color: var(--accent-green);
+  box-shadow: var(--neo-shadow);
+}
+
+.btn-primary svg {
+  stroke: var(--bg-main);
+  fill: none;
+}
+
+.btn-primary:hover {
+  background-color: #88d454;
+  border-color: #88d454;
+  transform: translate(-2px, -2px);
+  box-shadow: var(--neo-shadow-hover);
+}
+
+.btn-primary:hover svg {
+  transform: translateX(3px);
+}
+
+.btn-primary:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--neo-shadow-active);
+}
+
+.btn-secondary {
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  border-color: var(--border-subtle);
+  box-shadow: var(--neo-shadow);
+}
+
+.btn-secondary svg {
+  stroke: var(--accent-green);
+  fill: none;
+}
+
+.btn-secondary:hover {
+  background-color: var(--bg-surface-elevated);
+  border-color: var(--border-accent);
+  color: var(--text-primary);
+  transform: translate(-2px, -2px);
+  box-shadow: var(--neo-shadow-hover);
+}
+
+.btn-secondary:hover svg {
+  transform: translateX(3px);
+  stroke: var(--accent-yellow);
+}
+
+.btn-secondary:active {
+  transform: translate(2px, 2px);
+  box-shadow: var(--neo-shadow-active);
+}
+
+.btn-icon-left svg {
+  order: -1;
+}
+
+.btn-icon-left:hover svg {
+  transform: translateX(-3px);
+}

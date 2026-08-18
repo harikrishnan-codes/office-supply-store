@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication Matrix // Access Terminal</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body class="auth-body">
+
+    <div class="auth-viewport">
+        <div class="auth-bg-grid"></div>
+        <div class="auth-ambient-glow"></div>
+
+        <div class="auth-container">
+            <div class="auth-matrix-card">
+
+                <!-- Terminal Header Bar -->
+                <!-- Terminal Header Bar -->
+                <div class="auth-terminal-bar">
+                    <div class="terminal-dots">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+
+                    <!-- Go Back Button replacing terminal HUD ID -->
+                    <button type="button" class="auth-back-btn" id="terminal-back-btn" aria-label="Go back"
+                        onclick="window.location.href='index.html'">
+                        <i class="fa-solid fa-arrow-left"></i>
+                        <span>GO BACK</span>
+                    </button>
+                </div>
+
+                <div class="auth-card-body">
+
+                    <!-- 1. SIGNUP VIEW (Default Visible) -->
+                    <div class="auth-view active" id="view-signup">
+                        <div class="auth-title-block">
+                            <div class="hud-badge">
+                                <i class="fa-solid fa-user-plus"></i>
+                                <span>NEW OPERATOR ONBOARDING</span>
+                            </div>
+                            <h1 class="auth-heading">Initialize Credentials</h1>
+                            <p class="auth-desc">Provision hardware access keys and configure clearance permissions.</p>
+                        </div>
+
+                        <form class="auth-form" id="signup-form" novalidate>
+
+                            <!-- Custom Role Selector (No Select Tags) -->
+                            <div class="form-group" id="fg-signup-role">
+                                <label class="form-label">ASSIGN ACCESS ROLE</label>
+                                <div class="custom-role-matrix">
+                                    <input type="hidden" id="signup-role-val" value="client">
+                                    <button type="button" class="role-pill-btn active" data-role="client">
+                                        <i class="fa-solid fa-user-tie"></i>
+                                        <span>Client Workspace</span>
+                                    </button>
+                                    <button type="button" class="role-pill-btn" data-role="admin">
+                                        <i class="fa-solid fa-shield-halved"></i>
+                                        <span>Enterprise Admin</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Full Name (Alphabets Only) -->
+                            <div class="form-group" id="fg-signup-name">
+                                <label for="signup-name" class="form-label">OPERATOR // FULL NAME</label>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="signup-name" class="form-control"
+                                        placeholder="Alphabets only (e.g. Alex Mercer)" autocomplete="off">
+                                </div>
+                                <span class="field-error-msg" id="err-signup-name"></span>
+                            </div>
+
+                            <!-- Email Format -->
+                            <div class="form-group" id="fg-signup-email">
+                                <label for="signup-email" class="form-label">SECURITY // WORK EMAIL</label>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-at input-icon"></i>
+                                    <input type="email" id="signup-email" class="form-control"
+                                        placeholder="name@domain.com" autocomplete="off">
+                                </div>
+                                <span class="field-error-msg" id="err-signup-email"></span>
+                            </div>
+
+                            <!-- Password (Min 6 Characters + Toggle Eye) -->
+                            <div class="form-group" id="fg-signup-password">
+                                <label for="signup-password" class="form-label">ACCESS KEY // PASSWORD (MIN 6
+                                    CHARS)</label>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-lock input-icon"></i>
+                                    <input type="password" id="signup-password" class="form-control"
+                                        placeholder="••••••••" autocomplete="new-password">
+                                    <button type="button" class="eye-toggle-btn" data-toggle="signup-password"
+                                        aria-label="Toggle password visibility">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </div>
+                                <span class="field-error-msg" id="err-signup-password"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary auth-submit-btn">
+                                <span>Provision Account Matrix</span>
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </button>
+                        </form>
+
+                        <div class="auth-switch-prompt">
+                            <span>Already provisioned?</span>
+                            <button type="button" class="switch-link-btn" id="go-to-login">Access Login
+                                Terminal</button>
+                        </div>
+                    </div>
+
+                    <!-- 2. LOGIN VIEW -->
+                    <div class="auth-view" id="view-login">
+                        <div class="auth-title-block">
+                            <div class="hud-badge">
+                                <i class="fa-solid fa-right-to-bracket"></i>
+                                <span>VERIFY CREDENTIALS</span>
+                            </div>
+                            <h1 class="auth-heading">Terminal Login</h1>
+                            <p class="auth-desc">Authenticate operator telemetry to enter your active workspace
+                                dashboard.</p>
+                        </div>
+
+                        <form class="auth-form" id="login-form" novalidate>
+
+                            <!-- Operator Name (Alphabets Only) -->
+                            <div class="form-group" id="fg-login-name">
+                                <label for="login-name" class="form-label">OPERATOR // FULL NAME</label>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-user input-icon"></i>
+                                    <input type="text" id="login-name" class="form-control"
+                                        placeholder="Alphabets only (e.g. Alex Mercer)" autocomplete="off">
+                                </div>
+                                <span class="field-error-msg" id="err-login-name"></span>
+                            </div>
+
+                            <!-- Email Format -->
+                            <div class="form-group" id="fg-login-email">
+                                <label for="login-email" class="form-label">SECURITY // WORK EMAIL</label>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-at input-icon"></i>
+                                    <input type="email" id="login-email" class="form-control"
+                                        placeholder="name@domain.com" autocomplete="off">
+                                </div>
+                                <span class="field-error-msg" id="err-login-email"></span>
+                            </div>
+
+                            <!-- Password (Min 6 Characters + Toggle Eye) -->
+                            <div class="form-group" id="fg-login-password">
+                                <div class="label-with-action">
+                                    <label for="login-password" class="form-label">ACCESS KEY // PASSWORD</label>
+                                    <button type="button" class="forgot-link-btn" id="go-to-forgot">Forgot
+                                        Password?</button>
+                                </div>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-lock input-icon"></i>
+                                    <input type="password" id="login-password" class="form-control"
+                                        placeholder="••••••••" autocomplete="current-password">
+                                    <button type="button" class="eye-toggle-btn" data-toggle="login-password"
+                                        aria-label="Toggle password visibility">
+                                        <i class="fa-regular fa-eye"></i>
+                                    </button>
+                                </div>
+                                <span class="field-error-msg" id="err-login-password"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary auth-submit-btn">
+                                <span>Authorize &amp; Launch Dashboard</span>
+                                <i class="fa-solid fa-arrow-right-to-bracket"></i>
+                            </button>
+                        </form>
+
+                        <div class="auth-switch-prompt">
+                            <span>Need clearance keys?</span>
+                            <button type="button" class="switch-link-btn" id="go-to-signup">Initialize
+                                Registration</button>
+                        </div>
+                    </div>
+
+                    <!-- 3. FORGOT PASSWORD VIEW -->
+                    <div class="auth-view" id="view-forgot">
+                        <div class="auth-title-block">
+                            <div class="hud-badge">
+                                <i class="fa-solid fa-key"></i>
+                                <span>CREDENTIAL RECOVERY</span>
+                            </div>
+                            <h1 class="auth-heading">Key Recovery</h1>
+                            <p class="auth-desc">Transmit registered operator email to reset encryption tokens.</p>
+                        </div>
+
+                        <form class="auth-form" id="forgot-form" novalidate>
+                            <!-- Recovery Email Format -->
+                            <div class="form-group" id="fg-forgot-email">
+                                <label for="forgot-email" class="form-label">REGISTERED WORK EMAIL</label>
+                                <div class="input-wrap">
+                                    <i class="fa-solid fa-at input-icon"></i>
+                                    <input type="email" id="forgot-email" class="form-control"
+                                        placeholder="name@domain.com" autocomplete="off">
+                                </div>
+                                <span class="field-error-msg" id="err-forgot-email"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary auth-submit-btn">
+                                <span>Dispatch Recovery Link</span>
+                                <i class="fa-solid fa-paper-plane"></i>
+                            </button>
+                        </form>
+
+                        <div class="auth-switch-prompt">
+                            <span>Remembered password?</span>
+                            <button type="button" class="switch-link-btn" id="forgot-back-to-login">Back to Login
+                                Terminal</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="auth.js"></script>
+    <script>
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Views
+            const viewSignup = document.getElementById('view-signup');
+            const viewLogin = document.getElementById('view-login');
+            const viewForgot = document.getElementById('view-forgot');
+            const hudTitle = document.getElementById('auth-hud-title');
+
+            // Switch Triggers
+            const goToLoginBtn = document.getElementById('go-to-login');
+            const goToSignupBtn = document.getElementById('go-to-signup');
+            const goToForgotBtn = document.getElementById('go-to-forgot');
+            const forgotBackToLoginBtn = document.getElementById('forgot-back-to-login');
+
+            // Forms
+            const signupForm = document.getElementById('signup-form');
+            const loginForm = document.getElementById('login-form');
+            const forgotForm = document.getElementById('forgot-form');
+
+            // Input Fields & Errors
+            const signupName = document.getElementById('signup-name');
+            const signupEmail = document.getElementById('signup-email');
+            const signupPassword = document.getElementById('signup-password');
+            const signupRoleVal = document.getElementById('signup-role-val');
+            const rolePills = document.querySelectorAll('.role-pill-btn');
+
+            const loginName = document.getElementById('login-name');
+            const loginEmail = document.getElementById('login-email');
+            const loginPassword = document.getElementById('login-password');
+
+            const forgotEmail = document.getElementById('forgot-email');
+
+            // Error Groups
+            const fgSignupName = document.getElementById('fg-signup-name');
+            const fgSignupEmail = document.getElementById('fg-signup-email');
+            const fgSignupPassword = document.getElementById('fg-signup-password');
+
+            const fgLoginName = document.getElementById('fg-login-name');
+            const fgLoginEmail = document.getElementById('fg-login-email');
+            const fgLoginPassword = document.getElementById('fg-login-password');
+
+            const fgForgotEmail = document.getElementById('fg-forgot-email');
+
+            // Error Spans
+            const errSignupName = document.getElementById('err-signup-name');
+            const errSignupEmail = document.getElementById('err-signup-email');
+            const errSignupPassword = document.getElementById('err-signup-password');
+
+            const errLoginName = document.getElementById('err-login-name');
+            const errLoginEmail = document.getElementById('err-login-email');
+            const errLoginPassword = document.getElementById('err-login-password');
+
+            const errForgotEmail = document.getElementById('err-forgot-email');
+
+            // Regex Patterns
+            const nameRegex = /^[A-Za-z\s]+$/;
+            const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+
+            // 1. Navigation Controller Between Views
+            function showView(targetView, titleText) {
+                [viewSignup, viewLogin, viewForgot].forEach((v) => {
+                    v.classList.remove('active');
+                });
+                targetView.classList.add('active');
+                hudTitle.textContent = titleText;
+            }
+
+            goToLoginBtn.addEventListener('click', () => {
+                showView(viewLogin, 'AUTH_PROTOCOL // OPERATOR_LOGIN');
+            });
+
+            goToSignupBtn.addEventListener('click', () => {
+                showView(viewSignup, 'AUTH_PROTOCOL // INITIALIZE_REGISTRATION');
+            });
+
+            goToForgotBtn.addEventListener('click', () => {
+                showView(viewForgot, 'AUTH_PROTOCOL // CREDENTIAL_RECOVERY');
+            });
+
+            forgotBackToLoginBtn.addEventListener('click', () => {
+                showView(viewLogin, 'AUTH_PROTOCOL // OPERATOR_LOGIN');
+            });
+
+            // 2. Custom Role Pill Toggle (Client vs Admin)
+            rolePills.forEach((pill) => {
+                pill.addEventListener('click', () => {
+                    rolePills.forEach((p) => p.classList.remove('active'));
+                    pill.classList.add('active');
+                    signupRoleVal.value = pill.getAttribute('data-role');
+                });
+            });
+
+            // 3. Eye Password Visibility Toggles
+            const eyeToggles = document.querySelectorAll('.eye-toggle-btn');
+            eyeToggles.forEach((btn) => {
+                btn.addEventListener('click', () => {
+                    const targetId = btn.getAttribute('data-toggle');
+                    const input = document.getElementById(targetId);
+                    const icon = btn.querySelector('i');
+
+                    if (input.type === 'password') {
+                        input.type = 'text';
+                        icon.classList.remove('fa-eye');
+                        icon.classList.add('fa-eye-slash');
+                    } else {
+                        input.type = 'password';
+                        icon.classList.remove('fa-eye-slash');
+                        icon.classList.add('fa-eye');
+                    }
+                });
+            });
+
+            // Helpers
+            function setError(fg, errSpan, message) {
+                fg.classList.add('has-error');
+                errSpan.textContent = message;
+            }
+
+            function clearError(fg, errSpan) {
+                fg.classList.remove('has-error');
+                errSpan.textContent = '';
+            }
+
+            // Realtime Input Sanity Check
+            [signupName, loginName].forEach((inp) => {
+                inp.addEventListener('input', () => {
+                    const fg = inp.closest('.form-group');
+                    const err = fg.querySelector('.field-error-msg');
+                    if (inp.value.trim() && !nameRegex.test(inp.value)) {
+                        setError(fg, err, 'INVALID FORMAT: Alphabets and spaces only.');
+                    } else {
+                        clearError(fg, err);
+                    }
+                });
+            });
+
+            [signupEmail, loginEmail, forgotEmail].forEach((inp) => {
+                inp.addEventListener('input', () => {
+                    const fg = inp.closest('.form-group');
+                    const err = fg.querySelector('.field-error-msg');
+                    if (inp.value.trim() && !emailRegex.test(inp.value.trim())) {
+                        setError(fg, err, 'INVALID FORMAT: Enter a valid email format.');
+                    } else {
+                        clearError(fg, err);
+                    }
+                });
+            });
+
+            [signupPassword, loginPassword].forEach((inp) => {
+                inp.addEventListener('input', () => {
+                    const fg = inp.closest('.form-group');
+                    const err = fg.querySelector('.field-error-msg');
+                    if (inp.value.trim() && inp.value.length < 6) {
+                        setError(fg, err, 'SECURITY ERROR: Minimum 6 characters required.');
+                    } else {
+                        clearError(fg, err);
+                    }
+                });
+            });
+
+            // 4. SIGNUP SUBMIT VALIDATION
+            signupForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                let valid = true;
+
+                // Validate Name
+                if (!signupName.value.trim()) {
+                    setError(fgSignupName, errSignupName, 'REQUIRED: Operator name is required.');
+                    valid = false;
+                } else if (!nameRegex.test(signupName.value.trim())) {
+                    setError(fgSignupName, errSignupName, 'INVALID: Alphabets only allowed.');
+                    valid = false;
+                } else {
+                    clearError(fgSignupName, errSignupName);
+                }
+
+                // Validate Email
+                if (!signupEmail.value.trim()) {
+                    setError(fgSignupEmail, errSignupEmail, 'REQUIRED: Email cannot be empty.');
+                    valid = false;
+                } else if (!emailRegex.test(signupEmail.value.trim())) {
+                    setError(fgSignupEmail, errSignupEmail, 'INVALID: Proper email format required.');
+                    valid = false;
+                } else {
+                    clearError(fgSignupEmail, errSignupEmail);
+                }
+
+                // Validate Password
+                if (!signupPassword.value.trim()) {
+                    setError(fgSignupPassword, errSignupPassword, 'REQUIRED: Password is required.');
+                    valid = false;
+                } else if (signupPassword.value.length < 6) {
+                    setError(fgSignupPassword, errSignupPassword, 'PASSWORD SHORT: Min 6 characters required.');
+                    valid = false;
+                } else {
+                    clearError(fgSignupPassword, errSignupPassword);
+                }
+
+                if (valid) {
+                    // Store provisioned role & email in localStorage
+                    localStorage.setItem('auth_operator_name', signupName.value.trim());
+                    localStorage.setItem('auth_operator_email', signupEmail.value.trim());
+                    localStorage.setItem('auth_operator_role', signupRoleVal.value);
+
+                    // Reset all signup inputs
+                    signupForm.reset();
+                    signupRoleVal.value = 'client';
+                    rolePills.forEach((p) => p.classList.remove('active'));
+                    document.querySelector('[data-role="client"]').classList.add('active');
+
+                    // Auto redirect from signup to login
+                    showView(viewLogin, 'AUTH_PROTOCOL // OPERATOR_LOGIN');
+                }
+            });
+
+            // 5. LOGIN SUBMIT VALIDATION & ROLE-BASED ROUTING
+            loginForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                let valid = true;
+
+                // Validate Name
+                if (!loginName.value.trim()) {
+                    setError(fgLoginName, errLoginName, 'REQUIRED: Operator name is required.');
+                    valid = false;
+                } else if (!nameRegex.test(loginName.value.trim())) {
+                    setError(fgLoginName, errLoginName, 'INVALID: Alphabets only allowed.');
+                    valid = false;
+                } else {
+                    clearError(fgLoginName, errLoginName);
+                }
+
+                // Validate Email
+                if (!loginEmail.value.trim()) {
+                    setError(fgLoginEmail, errLoginEmail, 'REQUIRED: Email cannot be empty.');
+                    valid = false;
+                } else if (!emailRegex.test(loginEmail.value.trim())) {
+                    setError(fgLoginEmail, errLoginEmail, 'INVALID: Proper email format required.');
+                    valid = false;
+                } else {
+                    clearError(fgLoginEmail, errLoginEmail);
+                }
+
+                // Validate Password
+                if (!loginPassword.value.trim()) {
+                    setError(fgLoginPassword, errLoginPassword, 'REQUIRED: Password is required.');
+                    valid = false;
+                } else if (loginPassword.value.length < 6) {
+                    setError(fgLoginPassword, errLoginPassword, 'PASSWORD SHORT: Min 6 characters required.');
+                    valid = false;
+                } else {
+                    clearError(fgLoginPassword, errLoginPassword);
+                }
+
+                if (valid) {
+                    const activeEmail = loginEmail.value.trim();
+                    const activeName = loginName.value.trim();
+
+                    // Retrieve registered role (fallback to client)
+                    const assignedRole = localStorage.getItem('auth_operator_role') || 'client';
+
+                    // Save login state for dashboard display
+                    localStorage.setItem('active_login_email', activeEmail);
+                    localStorage.setItem('active_login_name', activeName);
+
+                    // Clear input fields
+                    loginForm.reset();
+
+                    // Role-based Redirection
+                    if (assignedRole === 'admin') {
+                        window.location.href = 'admin.html';
+                    } else {
+                        window.location.href = 'client.html';
+                    }
+                }
+            });
+
+            // 6. FORGOT PASSWORD SUBMIT VALIDATION & ERROR REDIRECT
+            forgotForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                let valid = true;
+
+                if (!forgotEmail.value.trim()) {
+                    setError(fgForgotEmail, errForgotEmail, 'REQUIRED: Recovery email cannot be empty.');
+                    valid = false;
+                } else if (!emailRegex.test(forgotEmail.value.trim())) {
+                    setError(fgForgotEmail, errForgotEmail, 'INVALID: Proper email format required.');
+                    valid = false;
+                } else {
+                    clearError(fgForgotEmail, errForgotEmail);
+                }
+
+                if (valid) {
+                    // Clear inputs
+                    forgotForm.reset();
+
+                    // Redirect to existing error.html
+                    window.location.href = 'error.html';
+                }
+            });
+        });
+
+    </script>
+
+
+</body>
+
+</html>
